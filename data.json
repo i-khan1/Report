@@ -154,15 +154,22 @@
         "SortTime":  210.31666666666666
     },
     {
-        "Subject":  "FAILED File Download",
-        "ExpectedTime":  "3:15 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
         "Subject":  "Daily SOD Files MMCD",
         "ExpectedTime":  "3:01 AM",
+        "ReceivedTime":  "11/30/2026 3:43 AM",
+        "Status":  "Present",
+        "SortTime":  223.68333333333334
+    },
+    {
+        "Subject":  "DAILY CASH ACCT SD REPORT",
+        "ExpectedTime":  "3:45 AM",
+        "ReceivedTime":  "11/30/2026 3:45 AM",
+        "Status":  "Present",
+        "SortTime":  225.91666666666666
+    },
+    {
+        "Subject":  "FAILED File Download",
+        "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
