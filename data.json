@@ -868,6 +868,13 @@
         "SortTime":  900.98333333333335
     },
     {
+        "Subject":  "Daily Settlement Report csv",
+        "ExpectedTime":  "3:21 PM",
+        "ReceivedTime":  "11/30/2026 3:19 PM",
+        "Status":  "Present",
+        "SortTime":  919.75
+    },
+    {
         "Subject":  "Tefra File Load FAILURE",
         "ExpectedTime":  "4:36 AM",
         "ReceivedTime":  "",
