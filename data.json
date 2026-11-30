@@ -294,14 +294,14 @@
         "SortTime":  300.55
     },
     {
-        "Subject":  "Daily SOD VCPS Files For Navcon",
+        "Subject":  "Daily Expired Options Assignments Velocity File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "11/30/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.66666666666669
     },
     {
-        "Subject":  "Daily Expired Options Assignments Velocity File",
+        "Subject":  "Daily SOD VCPS Files For Navcon",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "11/30/2026 5:00 AM",
         "Status":  "Present",
@@ -376,6 +376,27 @@
         "ReceivedTime":  "11/30/2026 5:17 AM",
         "Status":  "Present",
         "SortTime":  317.15000000000003
+    },
+    {
+        "Subject":  "Backnine Expiring Options File for",
+        "ExpectedTime":  "5:30 AM",
+        "ReceivedTime":  "11/30/2026 5:30 AM",
+        "Status":  "Present",
+        "SortTime":  330.15000000000003
+    },
+    {
+        "Subject":  "Succession daily Audit Trail Report",
+        "ExpectedTime":  "5:30 AM",
+        "ReceivedTime":  "11/30/2026 5:30 AM",
+        "Status":  "Present",
+        "SortTime":  330.31666666666666
+    },
+    {
+        "Subject":  "Daily Cash Account and Reg SHO Report",
+        "ExpectedTime":  "5:30 AM",
+        "ReceivedTime":  "11/30/2026 5:30 AM",
+        "Status":  "Present",
+        "SortTime":  330.33333333333331
     },
     {
         "Subject":  "Tefra File Load SUCCESS",
