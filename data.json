@@ -819,6 +819,13 @@
         "SortTime":  846.16666666666663
     },
     {
+        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
+        "ExpectedTime":  "4:37 PM",
+        "ReceivedTime":  "11/30/2026 2:12 PM",
+        "Status":  "Present",
+        "SortTime":  852.58333333333337
+    },
+    {
         "Subject":  "ACATS GENERATED Batch",
         "ExpectedTime":  "10:51 AM",
         "ReceivedTime":  "",
