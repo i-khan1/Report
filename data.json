@@ -159,5 +159,26 @@
         "ReceivedTime":  "12/1/2026 3:07 AM",
         "Status":  "Present",
         "SortTime":  187.56666666666666
+    },
+    {
+        "Subject":  "SUCCESS File Download",
+        "ExpectedTime":  "5:44 AM",
+        "ReceivedTime":  "12/1/2026 3:15 AM",
+        "Status":  "Present",
+        "SortTime":  195.21666666666667
+    },
+    {
+        "Subject":  "FAILED File Download",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
+        "Subject":  "SUCCESS File Download Completed",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
     }
 ]
