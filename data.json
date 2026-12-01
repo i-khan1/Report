@@ -987,6 +987,13 @@
         "SortTime":  846.2
     },
     {
+        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
+        "ExpectedTime":  "4:37 PM",
+        "ReceivedTime":  "12/1/2026 2:15 PM",
+        "Status":  "Present",
+        "SortTime":  855.86666666666667
+    },
+    {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
         "ExpectedTime":  "6:44 AM",
         "ReceivedTime":  "",
