@@ -51,9 +51,16 @@
     {
         "Subject":  "Daily SOD Files to Andes Investments Group",
         "ExpectedTime":  "2:33 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ReceivedTime":  "12/1/2026 2:47 AM",
+        "Status":  "Present",
+        "SortTime":  167.4
+    },
+    {
+        "Subject":  "Daily SOD Files to ASB Bank Corp",
+        "ExpectedTime":  "5:09 AM",
+        "ReceivedTime":  "12/1/2026 2:47 AM",
+        "Status":  "Present",
+        "SortTime":  167.91666666666666
     },
     {
         "Subject":  "MAXIT Upload Report",
