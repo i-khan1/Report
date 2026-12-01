@@ -1029,6 +1029,13 @@
         "SortTime":  995.5333333333333
     },
     {
+        "Subject":  "AllFunds Symbol Validation Report",
+        "ExpectedTime":  "7:28 PM",
+        "ReceivedTime":  "12/1/2026 4:42 PM",
+        "Status":  "Present",
+        "SortTime":  1002.7
+    },
+    {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
         "ExpectedTime":  "6:44 AM",
         "ReceivedTime":  "",
