@@ -973,6 +973,20 @@
         "SortTime":  1248.55
     },
     {
+        "Subject":  "Daily Activity to Tradepro",
+        "ExpectedTime":  "10:00 PM",
+        "ReceivedTime":  "11/30/2026 10:00 PM",
+        "Status":  "Present",
+        "SortTime":  1320.2
+    },
+    {
+        "Subject":  "Daily Dreyfus Rate",
+        "ExpectedTime":  "10:02 PM",
+        "ReceivedTime":  "11/30/2026 10:00 PM",
+        "Status":  "Present",
+        "SortTime":  1320.9166666666667
+    },
+    {
         "Subject":  "DVP Open Items Report for",
         "ExpectedTime":  "12:00 PM",
         "ReceivedTime":  "",
