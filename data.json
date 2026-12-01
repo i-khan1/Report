@@ -145,5 +145,19 @@
         "ReceivedTime":  "12/1/2026 3:05 AM",
         "Status":  "Present",
         "SortTime":  185.5
+    },
+    {
+        "Subject":  "FAILURE File Not Available on SFTP",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "12/1/2026 3:07 AM",
+        "Status":  "Present",
+        "SortTime":  187.5
+    },
+    {
+        "Subject":  "SUCCESS File Download Completed Secondary",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "12/1/2026 3:07 AM",
+        "Status":  "Present",
+        "SortTime":  187.56666666666666
     }
 ]
