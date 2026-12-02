@@ -1092,6 +1092,20 @@
         "SortTime":  1248.7833333333333
     },
     {
+        "Subject":  "Daily Dreyfus Rate",
+        "ExpectedTime":  "10:02 PM",
+        "ReceivedTime":  "12/1/2026 9:59 PM",
+        "Status":  "Present",
+        "SortTime":  1319.3500000000001
+    },
+    {
+        "Subject":  "Daily Activity to Tradepro",
+        "ExpectedTime":  "10:00 PM",
+        "ReceivedTime":  "12/1/2026 10:00 PM",
+        "Status":  "Present",
+        "SortTime":  1320.2
+    },
+    {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
         "ExpectedTime":  "6:44 AM",
         "ReceivedTime":  "",
