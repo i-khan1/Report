@@ -371,14 +371,14 @@
         "SortTime":  305.23333333333335
     },
     {
-        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
+        "Subject":  "Daily Cust Short file to Hexstone Capital LLC",
         "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/2/2026 5:15 AM",
         "Status":  "Present",
         "SortTime":  315.45
     },
     {
-        "Subject":  "Daily Cust Short file to Hexstone Capital LLC",
+        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
         "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/2/2026 5:15 AM",
         "Status":  "Present",
@@ -427,14 +427,14 @@
         "SortTime":  322.3
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Options Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/2/2026 5:22 AM",
         "Status":  "Present",
         "SortTime":  322.36666666666667
     },
     {
-        "Subject":  "Options Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/2/2026 5:22 AM",
         "Status":  "Present",
@@ -488,6 +488,13 @@
         "ReceivedTime":  "12/2/2026 5:30 AM",
         "Status":  "Present",
         "SortTime":  330.38333333333333
+    },
+    {
+        "Subject":  "Need To Borrow Report and REGSHO PDF",
+        "ExpectedTime":  "9:29 AM",
+        "ReceivedTime":  "12/2/2026 5:32 AM",
+        "Status":  "Present",
+        "SortTime":  332.3
     },
     {
         "Subject":  "FAILURE File Transfer Issue",
