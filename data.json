@@ -749,14 +749,14 @@
         "SortTime":  450.35
     },
     {
-        "Subject":  "Daily Exercise and Assignment of GDN",
+        "Subject":  "Eventus Upload Status",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
         "SortTime":  480.28333333333336
     },
     {
-        "Subject":  "Eventus Upload Status",
+        "Subject":  "Daily Exercise and Assignment of GDN",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
@@ -845,6 +845,13 @@
         "ReceivedTime":  "12/2/2026 9:10 AM",
         "Status":  "Present",
         "SortTime":  550.88333333333333
+    },
+    {
+        "Subject":  "Daily Activity Report to Ambrus Sundial",
+        "ExpectedTime":  "9:16 AM",
+        "ReceivedTime":  "12/2/2026 9:16 AM",
+        "Status":  "Present",
+        "SortTime":  556.4
     },
     {
         "Subject":  "VEL SEC DB Transaction Availability REVIEW REQUIRED Through",
