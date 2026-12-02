@@ -224,6 +224,13 @@
         "SortTime":  231.3
     },
     {
+        "Subject":  "Daily OTC File",
+        "ExpectedTime":  "3:55 AM",
+        "ReceivedTime":  "12/2/2026 3:55 AM",
+        "Status":  "Present",
+        "SortTime":  235.15
+    },
+    {
         "Subject":  "NVSTR files generated",
         "ExpectedTime":  "1:30 AM",
         "ReceivedTime":  "",
