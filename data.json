@@ -308,14 +308,14 @@
         "SortTime":  300.15000000000003
     },
     {
-        "Subject":  "Daily Option Exercise Assignments File to Valuable",
+        "Subject":  "Daily DIVFT DIVNRA Activity",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/2/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.18333333333334
     },
     {
-        "Subject":  "Daily DIVFT DIVNRA Activity",
+        "Subject":  "Daily Option Exercise Assignments File to Valuable",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/2/2026 5:00 AM",
         "Status":  "Present",
@@ -866,6 +866,13 @@
         "ReceivedTime":  "12/2/2026 10:06 AM",
         "Status":  "Present",
         "SortTime":  606.23333333333335
+    },
+    {
+        "Subject":  "PM Reports V Horizon Notifications",
+        "ExpectedTime":  "9:10 AM",
+        "ReceivedTime":  "12/2/2026 10:29 AM",
+        "Status":  "Present",
+        "SortTime":  629.55000000000007
     },
     {
         "Subject":  "VEL SEC DB Transaction Availability REVIEW REQUIRED Through",
