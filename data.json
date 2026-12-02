@@ -749,14 +749,14 @@
         "SortTime":  450.35
     },
     {
-        "Subject":  "Eventus Upload Status",
+        "Subject":  "Daily Exercise and Assignment of GDN",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
         "SortTime":  480.28333333333336
     },
     {
-        "Subject":  "Daily Exercise and Assignment of GDN",
+        "Subject":  "Eventus Upload Status",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
@@ -936,6 +936,13 @@
         "ReceivedTime":  "12/2/2026 2:06 PM",
         "Status":  "Present",
         "SortTime":  846.25
+    },
+    {
+        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
+        "ExpectedTime":  "4:37 PM",
+        "ReceivedTime":  "12/2/2026 2:14 PM",
+        "Status":  "Present",
+        "SortTime":  854.26666666666665
     },
     {
         "Subject":  "DVP Open Items Report for",
