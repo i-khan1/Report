@@ -749,14 +749,14 @@
         "SortTime":  450.35
     },
     {
-        "Subject":  "Daily Exercise and Assignment of GDN",
+        "Subject":  "Eventus Upload Status",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
         "SortTime":  480.28333333333336
     },
     {
-        "Subject":  "Eventus Upload Status",
+        "Subject":  "Daily Exercise and Assignment of GDN",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
@@ -957,6 +957,13 @@
         "ReceivedTime":  "12/2/2026 3:00 PM",
         "Status":  "Present",
         "SortTime":  900.7833333333333
+    },
+    {
+        "Subject":  "Daily Settlement Report csv",
+        "ExpectedTime":  "3:21 PM",
+        "ReceivedTime":  "12/2/2026 3:17 PM",
+        "Status":  "Present",
+        "SortTime":  917.98333333333335
     },
     {
         "Subject":  "DVP Open Items Report for",
