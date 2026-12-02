@@ -308,14 +308,14 @@
         "SortTime":  300.15000000000003
     },
     {
-        "Subject":  "Daily DIVFT DIVNRA Activity",
+        "Subject":  "Daily Option Exercise Assignments File to Valuable",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/2/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.18333333333334
     },
     {
-        "Subject":  "Daily Option Exercise Assignments File to Valuable",
+        "Subject":  "Daily DIVFT DIVNRA Activity",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/2/2026 5:00 AM",
         "Status":  "Present",
@@ -371,14 +371,14 @@
         "SortTime":  305.23333333333335
     },
     {
-        "Subject":  "Daily Cust Short file to Hexstone Capital LLC",
+        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
         "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/2/2026 5:15 AM",
         "Status":  "Present",
         "SortTime":  315.45
     },
     {
-        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
+        "Subject":  "Daily Cust Short file to Hexstone Capital LLC",
         "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/2/2026 5:15 AM",
         "Status":  "Present",
@@ -971,6 +971,13 @@
         "ReceivedTime":  "12/2/2026 4:00 PM",
         "Status":  "Present",
         "SortTime":  960.2
+    },
+    {
+        "Subject":  "AllFunds Symbol Validation Report",
+        "ExpectedTime":  "7:28 PM",
+        "ReceivedTime":  "12/2/2026 4:21 PM",
+        "Status":  "Present",
+        "SortTime":  981.56666666666672
     },
     {
         "Subject":  "DVP Open Items Report for",
