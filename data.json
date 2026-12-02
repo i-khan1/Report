@@ -749,14 +749,14 @@
         "SortTime":  450.35
     },
     {
-        "Subject":  "Daily Exercise and Assignment of GDN",
+        "Subject":  "Eventus Upload Status",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
         "SortTime":  480.28333333333336
     },
     {
-        "Subject":  "Eventus Upload Status",
+        "Subject":  "Daily Exercise and Assignment of GDN",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
@@ -1013,6 +1013,20 @@
         "ReceivedTime":  "12/2/2026 5:10 PM",
         "Status":  "Present",
         "SortTime":  1030.2333333333333
+    },
+    {
+        "Subject":  "Daily ETB File to Eduardo",
+        "ExpectedTime":  "5:30 PM",
+        "ReceivedTime":  "12/2/2026 5:30 PM",
+        "Status":  "Present",
+        "SortTime":  1050.2333333333333
+    },
+    {
+        "Subject":  "Daily ETB File to Augustus",
+        "ExpectedTime":  "5:31 PM",
+        "ReceivedTime":  "12/2/2026 5:30 PM",
+        "Status":  "Present",
+        "SortTime":  1050.3166666666666
     },
     {
         "Subject":  "DVP Open Items Report for",
