@@ -749,14 +749,14 @@
         "SortTime":  450.35
     },
     {
-        "Subject":  "Eventus Upload Status",
+        "Subject":  "Daily Exercise and Assignment of GDN",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
         "SortTime":  480.28333333333336
     },
     {
-        "Subject":  "Daily Exercise and Assignment of GDN",
+        "Subject":  "Eventus Upload Status",
         "ExpectedTime":  "8:00 AM",
         "ReceivedTime":  "12/2/2026 8:00 AM",
         "Status":  "Present",
@@ -859,6 +859,13 @@
         "ReceivedTime":  "12/2/2026 9:31 AM",
         "Status":  "Present",
         "SortTime":  571.95
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/2/2026 10:06 AM",
+        "Status":  "Present",
+        "SortTime":  606.23333333333335
     },
     {
         "Subject":  "VEL SEC DB Transaction Availability REVIEW REQUIRED Through",
