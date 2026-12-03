@@ -763,6 +763,20 @@
         "SortTime":  481.68333333333334
     },
     {
+        "Subject":  "Daily SOD to BitDelta Limited",
+        "ExpectedTime":  "8:05 AM",
+        "ReceivedTime":  "12/3/2026 8:05 AM",
+        "Status":  "Present",
+        "SortTime":  485.31666666666666
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/3/2026 8:06 AM",
+        "Status":  "Present",
+        "SortTime":  486.2166666666667
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
