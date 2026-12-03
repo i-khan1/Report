@@ -371,14 +371,14 @@
         "SortTime":  300.8
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Options Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.85
     },
     {
-        "Subject":  "Options Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
@@ -908,6 +908,13 @@
         "ReceivedTime":  "12/3/2026 1:06 PM",
         "Status":  "Present",
         "SortTime":  786.25
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/3/2026 2:06 PM",
+        "Status":  "Present",
+        "SortTime":  846.6
     },
     {
         "Subject":  "ACATS SUCCESS Batch",
