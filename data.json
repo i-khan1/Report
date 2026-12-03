@@ -791,6 +791,13 @@
         "SortTime":  510.36666666666667
     },
     {
+        "Subject":  "GATO File Log Report",
+        "ExpectedTime":  "2:40 AM",
+        "ReceivedTime":  "12/3/2026 8:35 AM",
+        "Status":  "Present",
+        "SortTime":  515.86666666666667
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
