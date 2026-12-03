@@ -1036,6 +1036,13 @@
         "SortTime":  1090.2
     },
     {
+        "Subject":  "KISA NHIS gross and net different direction EOD",
+        "ExpectedTime":  "8:47 PM",
+        "ReceivedTime":  "12/2/2026 8:48 PM",
+        "Status":  "Present",
+        "SortTime":  1248.7333333333333
+    },
+    {
         "Subject":  "DVP Open Items Report for",
         "ExpectedTime":  "12:00 PM",
         "ReceivedTime":  "",
@@ -1073,13 +1080,6 @@
     {
         "Subject":  "VEL SEC DB Transaction Availability REVIEW REQUIRED Through",
         "ExpectedTime":  "8:38 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "KISA NHIS gross and net different direction EOD",
-        "ExpectedTime":  "8:47 PM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
