@@ -371,14 +371,14 @@
         "SortTime":  300.8
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Options Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.85
     },
     {
-        "Subject":  "Options Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
@@ -950,6 +950,13 @@
         "ReceivedTime":  "12/3/2026 3:00 PM",
         "Status":  "Present",
         "SortTime":  900.86666666666667
+    },
+    {
+        "Subject":  "Daily Settlement Report csv",
+        "ExpectedTime":  "3:21 PM",
+        "ReceivedTime":  "12/3/2026 3:17 PM",
+        "Status":  "Present",
+        "SortTime":  917.51666666666665
     },
     {
         "Subject":  "DVP Open Items Report for",
