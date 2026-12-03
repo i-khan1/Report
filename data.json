@@ -371,14 +371,14 @@
         "SortTime":  300.8
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Options Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.85
     },
     {
-        "Subject":  "Options Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
@@ -803,6 +803,20 @@
         "ReceivedTime":  "12/3/2026 8:45 AM",
         "Status":  "Present",
         "SortTime":  525.9
+    },
+    {
+        "Subject":  "Daily RMS Audit History File",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/3/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.4666666666667
+    },
+    {
+        "Subject":  "Daily NTA File For Vaticine",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/3/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.95
     },
     {
         "Subject":  "FAILED Egret File Upload",
