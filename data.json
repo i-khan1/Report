@@ -371,14 +371,14 @@
         "SortTime":  300.8
     },
     {
-        "Subject":  "Options Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.85
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Options Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/3/2026 5:00 AM",
         "Status":  "Present",
@@ -838,6 +838,13 @@
         "ReceivedTime":  "12/3/2026 9:16 AM",
         "Status":  "Present",
         "SortTime":  556.33333333333337
+    },
+    {
+        "Subject":  "Daily AVSC Lifecycle File of Succession",
+        "ExpectedTime":  "9:30 AM",
+        "ReceivedTime":  "12/3/2026 9:30 AM",
+        "Status":  "Present",
+        "SortTime":  570.35
     },
     {
         "Subject":  "FAILED Egret File Upload",
