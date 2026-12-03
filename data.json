@@ -658,6 +658,41 @@
         "SortTime":  392.68333333333334
     },
     {
+        "Subject":  "Daily LATAM Margin Report",
+        "ExpectedTime":  "10:29 AM",
+        "ReceivedTime":  "12/3/2026 6:59 AM",
+        "Status":  "Present",
+        "SortTime":  419.58333333333331
+    },
+    {
+        "Subject":  "Daily SOD to Acumen Global",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/3/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.26666666666665
+    },
+    {
+        "Subject":  "Stock VS Borrow File",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/3/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.26666666666665
+    },
+    {
+        "Subject":  "SUCCESS Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "9:37 PM",
+        "ReceivedTime":  "12/3/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.78333333333336
+    },
+    {
+        "Subject":  "TradeBlazer Reports",
+        "ExpectedTime":  "8:00 AM",
+        "ReceivedTime":  "12/3/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.78333333333336
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
