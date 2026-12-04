@@ -287,6 +287,20 @@
         "SortTime":  241.56666666666666
     },
     {
+        "Subject":  "GATO File Log Report",
+        "ExpectedTime":  "2:40 AM",
+        "ReceivedTime":  "12/4/2026 4:02 AM",
+        "Status":  "Present",
+        "SortTime":  242.16666666666669
+    },
+    {
+        "Subject":  "Daily PTP Block List",
+        "ExpectedTime":  "4:05 AM",
+        "ReceivedTime":  "12/4/2026 4:05 AM",
+        "Status":  "Present",
+        "SortTime":  245.25
+    },
+    {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
