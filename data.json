@@ -98,14 +98,14 @@
         "SortTime":  180.36666666666667
     },
     {
-        "Subject":  "Daily SOD ETB File to STRATOSPHERE CAPITAL LLC",
+        "Subject":  "Daily SOD to Hexstone Capital LLC",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/4/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.38333333333333
     },
     {
-        "Subject":  "Daily SOD to Hexstone Capital LLC",
+        "Subject":  "Daily SOD ETB File to STRATOSPHERE CAPITAL LLC",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/4/2026 3:00 AM",
         "Status":  "Present",
@@ -712,6 +712,13 @@
         "ReceivedTime":  "12/4/2026 7:15 AM",
         "Status":  "Present",
         "SortTime":  435.43333333333334
+    },
+    {
+        "Subject":  "Exercise and Assignment file for VCLT",
+        "ExpectedTime":  "7:21 AM",
+        "ReceivedTime":  "12/4/2026 7:21 AM",
+        "Status":  "Present",
+        "SortTime":  441.76666666666665
     },
     {
         "Subject":  "FAILED Egret File Upload",
