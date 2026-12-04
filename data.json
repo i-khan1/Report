@@ -777,6 +777,20 @@
         "SortTime":  486.13333333333333
     },
     {
+        "Subject":  "Daily c Report",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/4/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.18333333333334
+    },
+    {
+        "Subject":  "Fixed Income Inteliclear Trial Balance",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/4/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.38333333333333
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
