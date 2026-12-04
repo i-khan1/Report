@@ -98,14 +98,14 @@
         "SortTime":  180.36666666666667
     },
     {
-        "Subject":  "Daily SOD to Hexstone Capital LLC",
+        "Subject":  "Daily SOD ETB File to STRATOSPHERE CAPITAL LLC",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/4/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.38333333333333
     },
     {
-        "Subject":  "Daily SOD ETB File to STRATOSPHERE CAPITAL LLC",
+        "Subject":  "Daily SOD to Hexstone Capital LLC",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/4/2026 3:00 AM",
         "Status":  "Present",
@@ -187,6 +187,13 @@
         "ReceivedTime":  "12/4/2026 3:30 AM",
         "Status":  "Present",
         "SortTime":  210.36666666666667
+    },
+    {
+        "Subject":  "VCVW OvernightSilexxPosition File Status SUCCESS",
+        "ExpectedTime":  "4:28 AM",
+        "ReceivedTime":  "12/4/2026 3:35 AM",
+        "Status":  "Present",
+        "SortTime":  215.31666666666666
     },
     {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
