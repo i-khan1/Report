@@ -98,14 +98,14 @@
         "SortTime":  180.36666666666667
     },
     {
-        "Subject":  "Daily SOD to Hexstone Capital LLC",
+        "Subject":  "Daily SOD ETB File to STRATOSPHERE CAPITAL LLC",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/4/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.38333333333333
     },
     {
-        "Subject":  "Daily SOD ETB File to STRATOSPHERE CAPITAL LLC",
+        "Subject":  "Daily SOD to Hexstone Capital LLC",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/4/2026 3:00 AM",
         "Status":  "Present",
@@ -140,15 +140,29 @@
         "SortTime":  180.91666666666666
     },
     {
-        "Subject":  "HIGH BetaNXT CBRS upload failed",
-        "ExpectedTime":  "3:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "Subject":  "FAILURE File Not Available on SFTP",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "12/4/2026 3:05 AM",
+        "Status":  "Present",
+        "SortTime":  185.28333333333333
+    },
+    {
+        "Subject":  "SUCCESS File Download Completed Secondary",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "12/4/2026 3:05 AM",
+        "Status":  "Present",
+        "SortTime":  185.31666666666666
     },
     {
         "Subject":  "MAXIT Upload Report",
         "ExpectedTime":  "2:47 AM",
+        "ReceivedTime":  "12/4/2026 3:06 AM",
+        "Status":  "Present",
+        "SortTime":  186.23333333333335
+    },
+    {
+        "Subject":  "HIGH BetaNXT CBRS upload failed",
+        "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
