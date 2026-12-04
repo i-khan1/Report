@@ -917,6 +917,13 @@
         "SortTime":  846.13333333333333
     },
     {
+        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
+        "ExpectedTime":  "4:37 PM",
+        "ReceivedTime":  "12/4/2026 2:15 PM",
+        "Status":  "Present",
+        "SortTime":  855.75
+    },
+    {
         "Subject":  "DVP Open Items Report for",
         "ExpectedTime":  "12:00 PM",
         "ReceivedTime":  "",
