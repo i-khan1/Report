@@ -119,17 +119,17 @@
         "SortTime":  421.91666666666669
     },
     {
-        "Subject":  "Locate Vs GS Comparison File",
-        "ExpectedTime":  "5:15 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
         "Subject":  "Goldman s daily Assignment and Exercise File",
         "ExpectedTime":  "5:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ReceivedTime":  "12/5/2026 7:56 AM",
+        "Status":  "Present",
+        "SortTime":  476.63333333333333
+    },
+    {
+        "Subject":  "Locate Vs GS Comparison File",
+        "ExpectedTime":  "5:15 AM",
+        "ReceivedTime":  "12/5/2026 7:57 AM",
+        "Status":  "Present",
+        "SortTime":  477.1
     }
 ]
