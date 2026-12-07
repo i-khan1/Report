@@ -63,14 +63,14 @@
         "SortTime":  180.35
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.36666666666667
     },
     {
-        "Subject":  "SUCCESS Egret File Upload",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
@@ -803,6 +803,13 @@
         "ReceivedTime":  "12/7/2026 2:06 PM",
         "Status":  "Present",
         "SortTime":  846.30000000000007
+    },
+    {
+        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
+        "ExpectedTime":  "4:37 PM",
+        "ReceivedTime":  "12/7/2026 2:15 PM",
+        "Status":  "Present",
+        "SortTime":  855.7833333333333
     },
     {
         "Subject":  "DVP Open Items Report for",
