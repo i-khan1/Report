@@ -63,14 +63,14 @@
         "SortTime":  180.35
     },
     {
-        "Subject":  "SUCCESS Egret File Upload",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.36666666666667
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
@@ -406,14 +406,14 @@
         "SortTime":  345.45
     },
     {
-        "Subject":  "Daily Cust Short Int file for Vaticine",
+        "Subject":  "Daily Cust Short Int file for Valuable",
         "ExpectedTime":  "5:45 AM",
         "ReceivedTime":  "12/7/2026 5:45 AM",
         "Status":  "Present",
         "SortTime":  345.61666666666667
     },
     {
-        "Subject":  "Daily Cust Short Int file for Valuable",
+        "Subject":  "Daily Cust Short Int file for Vaticine",
         "ExpectedTime":  "5:45 AM",
         "ReceivedTime":  "12/7/2026 5:45 AM",
         "Status":  "Present",
@@ -782,6 +782,13 @@
         "ReceivedTime":  "12/7/2026 12:09 PM",
         "Status":  "Present",
         "SortTime":  729.30000000000007
+    },
+    {
+        "Subject":  "Ambrus Executions",
+        "ExpectedTime":  "12:40 PM",
+        "ReceivedTime":  "12/7/2026 12:40 PM",
+        "Status":  "Present",
+        "SortTime":  760.2833333333333
     },
     {
         "Subject":  "ACATS SUCCESS Batch",
