@@ -63,14 +63,14 @@
         "SortTime":  180.35
     },
     {
-        "Subject":  "SUCCESS Egret File Upload",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.36666666666667
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
@@ -369,6 +369,27 @@
         "ReceivedTime":  "12/7/2026 5:22 AM",
         "Status":  "Present",
         "SortTime":  322.83333333333331
+    },
+    {
+        "Subject":  "Backnine Expiring Options File for",
+        "ExpectedTime":  "5:30 AM",
+        "ReceivedTime":  "12/7/2026 5:30 AM",
+        "Status":  "Present",
+        "SortTime":  330.23333333333335
+    },
+    {
+        "Subject":  "Daily Cash Account and Reg SHO Report",
+        "ExpectedTime":  "5:30 AM",
+        "ReceivedTime":  "12/7/2026 5:30 AM",
+        "Status":  "Present",
+        "SortTime":  330.48333333333335
+    },
+    {
+        "Subject":  "Succession daily Audit Trail Report",
+        "ExpectedTime":  "5:30 AM",
+        "ReceivedTime":  "12/7/2026 5:30 AM",
+        "Status":  "Present",
+        "SortTime":  330.56666666666666
     },
     {
         "Subject":  "Daily OCC LOPR Files",
