@@ -112,6 +112,20 @@
         "SortTime":  180.86666666666667
     },
     {
+        "Subject":  "FAILURE File Not Available on SFTP",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "12/7/2026 3:05 AM",
+        "Status":  "Present",
+        "SortTime":  185.26666666666668
+    },
+    {
+        "Subject":  "FAILURE File Not Available on SFTP Secondary",
+        "ExpectedTime":  "11:15 AM",
+        "ReceivedTime":  "12/7/2026 3:05 AM",
+        "Status":  "Present",
+        "SortTime":  185.33333333333334
+    },
+    {
         "Subject":  "Daily SOD Files to Andes Investments Group",
         "ExpectedTime":  "2:33 AM",
         "ReceivedTime":  "",
