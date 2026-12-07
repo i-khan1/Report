@@ -63,14 +63,14 @@
         "SortTime":  180.35
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.36666666666667
     },
     {
-        "Subject":  "SUCCESS Egret File Upload",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/7/2026 3:00 AM",
         "Status":  "Present",
@@ -390,6 +390,13 @@
         "ReceivedTime":  "12/7/2026 5:30 AM",
         "Status":  "Present",
         "SortTime":  330.56666666666666
+    },
+    {
+        "Subject":  "Need To Borrow Report and REGSHO PDF",
+        "ExpectedTime":  "9:29 AM",
+        "ReceivedTime":  "12/7/2026 5:33 AM",
+        "Status":  "Present",
+        "SortTime":  333.38333333333333
     },
     {
         "Subject":  "Daily OCC LOPR Files",
