@@ -749,6 +749,13 @@
         "SortTime":  666.36666666666667
     },
     {
+        "Subject":  "Daily SOD to Usmart Capital LLC",
+        "ExpectedTime":  "11:50 AM",
+        "ReceivedTime":  "12/7/2026 11:50 AM",
+        "Status":  "Present",
+        "SortTime":  710.83333333333337
+    },
+    {
         "Subject":  "ACATS GENERATED Batch",
         "ExpectedTime":  "10:51 AM",
         "ReceivedTime":  "",
@@ -765,6 +772,13 @@
     {
         "Subject":  "VEL SEC DB Transaction Availability REVIEW REQUIRED Through",
         "ExpectedTime":  "8:38 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
+        "Subject":  "FIS File Delivered VCC cp security n",
+        "ExpectedTime":  "11:52 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
