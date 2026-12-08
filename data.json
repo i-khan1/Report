@@ -77,14 +77,14 @@
         "SortTime":  180.31666666666666
     },
     {
-        "Subject":  "Daily SOD to Hexstone Capital LLC",
+        "Subject":  "Daily SOD Files for Bull Markets",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/8/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.35
     },
     {
-        "Subject":  "Daily SOD Files for Bull Markets",
+        "Subject":  "Daily SOD to Hexstone Capital LLC",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/8/2026 3:00 AM",
         "Status":  "Present",
@@ -152,6 +152,20 @@
         "ReceivedTime":  "12/8/2026 3:15 AM",
         "Status":  "Present",
         "SortTime":  195.25
+    },
+    {
+        "Subject":  "Daily SOD ETB File to QUICK CAPITAL LLC",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/8/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.31666666666666
+    },
+    {
+        "Subject":  "Daily SOD ETB File to Galloway Capital LP",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/8/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.35
     },
     {
         "Subject":  "Daily SOD Files to Andes Investments Group",
