@@ -184,8 +184,22 @@
     {
         "Subject":  "Daily SOD Files to Andes Investments Group",
         "ExpectedTime":  "2:33 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ReceivedTime":  "12/8/2026 3:41 AM",
+        "Status":  "Present",
+        "SortTime":  221.91666666666666
+    },
+    {
+        "Subject":  "Daily SOD Files to ASB Bank Corp",
+        "ExpectedTime":  "5:09 AM",
+        "ReceivedTime":  "12/8/2026 3:42 AM",
+        "Status":  "Present",
+        "SortTime":  222.48333333333335
+    },
+    {
+        "Subject":  "DAILY CASH ACCT SD REPORT",
+        "ExpectedTime":  "3:45 AM",
+        "ReceivedTime":  "12/8/2026 3:45 AM",
+        "Status":  "Present",
+        "SortTime":  225.86666666666667
     }
 ]
