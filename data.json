@@ -611,9 +611,9 @@
     {
         "Subject":  "Daily Cust Short Int file for Vaticine",
         "ExpectedTime":  "5:45 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ReceivedTime":  "12/8/2026 6:10 AM",
+        "Status":  "Present",
+        "SortTime":  370.68333333333334
     },
     {
         "Subject":  "Succession daily Audit Trail Report",
