@@ -364,14 +364,14 @@
         "SortTime":  300.53333333333336
     },
     {
-        "Subject":  "Margin Reports",
+        "Subject":  "Daily Expired Options Assignments Velocity File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/8/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.58333333333331
     },
     {
-        "Subject":  "Daily Expired Options Assignments Velocity File",
+        "Subject":  "Margin Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/8/2026 5:00 AM",
         "Status":  "Present",
@@ -553,14 +553,14 @@
         "SortTime":  360.68333333333334
     },
     {
-        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/8/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.73333333333335
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/8/2026 6:00 AM",
         "Status":  "Present",
@@ -817,6 +817,13 @@
         "ReceivedTime":  "12/8/2026 9:06 AM",
         "Status":  "Present",
         "SortTime":  546.18333333333339
+    },
+    {
+        "Subject":  "PM Reports V Horizon Notifications",
+        "ExpectedTime":  "9:10 AM",
+        "ReceivedTime":  "12/8/2026 9:10 AM",
+        "Status":  "Present",
+        "SortTime":  550.86666666666667
     },
     {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
