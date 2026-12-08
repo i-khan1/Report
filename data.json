@@ -457,9 +457,9 @@
     {
         "Subject":  "Daily Cust Short file to Augustus Stock Loan Interest",
         "ExpectedTime":  "5:15 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ReceivedTime":  "12/8/2026 5:17 AM",
+        "Status":  "Present",
+        "SortTime":  317.2166666666667
     },
     {
         "Subject":  "Daily Open SD Fails Report for Capital",
