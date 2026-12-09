@@ -560,14 +560,14 @@
         "SortTime":  360.7
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/9/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.75
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/9/2026 6:00 AM",
         "Status":  "Present",
@@ -705,6 +705,13 @@
         "ReceivedTime":  "12/9/2026 7:21 AM",
         "Status":  "Present",
         "SortTime":  441.8
+    },
+    {
+        "Subject":  "OPNSACOB",
+        "ExpectedTime":  "7:30 AM",
+        "ReceivedTime":  "12/9/2026 7:30 AM",
+        "Status":  "Present",
+        "SortTime":  450.2166666666667
     },
     {
         "Subject":  "Daily OTC File",
