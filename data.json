@@ -224,6 +224,62 @@
         "SortTime":  235.23333333333335
     },
     {
+        "Subject":  "Daily OTC File",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.20000000000002
+    },
+    {
+        "Subject":  "Daily OTC File",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.28333333333333
+    },
+    {
+        "Subject":  "Daily OTC File to GTN America",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.3
+    },
+    {
+        "Subject":  "Daily Activity File to Ambrus",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.53333333333333
+    },
+    {
+        "Subject":  "Daily OCC LOPR Files",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.75
+    },
+    {
+        "Subject":  "Daily SOD ETB File to Blackwell Global Investments",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.76666666666668
+    },
+    {
+        "Subject":  "Daily SOD ETB File to GTN America",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.8
+    },
+    {
+        "Subject":  "Reconciliation Portfolio Margin COB",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/9/2026 4:01 AM",
+        "Status":  "Present",
+        "SortTime":  241.51666666666668
+    },
+    {
         "Subject":  "ALERT NVSTR file s missing issue s",
         "ExpectedTime":  "1:30 AM",
         "ReceivedTime":  "",
