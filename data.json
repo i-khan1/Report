@@ -560,14 +560,14 @@
         "SortTime":  360.7
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/9/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.75
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/9/2026 6:00 AM",
         "Status":  "Present",
@@ -936,6 +936,13 @@
         "ReceivedTime":  "12/9/2026 2:56 PM",
         "Status":  "Present",
         "SortTime":  896.2166666666667
+    },
+    {
+        "Subject":  "DVP Open Items Report at Velocity Clearing",
+        "ExpectedTime":  "3:00 PM",
+        "ReceivedTime":  "12/9/2026 3:00 PM",
+        "Status":  "Present",
+        "SortTime":  900.9666666666667
     },
     {
         "Subject":  "ACATS GENERATED Batch",
