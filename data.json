@@ -168,6 +168,20 @@
         "SortTime":  195.20000000000002
     },
     {
+        "Subject":  "Daily SOD ETB File to QUICK CAPITAL LLC",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/9/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.31666666666666
+    },
+    {
+        "Subject":  "Daily SOD ETB File to Galloway Capital LP",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/9/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.33333333333334
+    },
+    {
         "Subject":  "ALERT NVSTR file s missing issue s",
         "ExpectedTime":  "1:30 AM",
         "ReceivedTime":  "",
