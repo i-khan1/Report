@@ -441,15 +441,15 @@
         "SortTime":  315.43333333333334
     },
     {
-        "Subject":  "Daily Cust Short file to Exante",
-        "ExpectedTime":  "9:06 AM",
+        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
+        "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/9/2026 5:15 AM",
         "Status":  "Present",
         "SortTime":  315.45
     },
     {
-        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
-        "ExpectedTime":  "5:15 AM",
+        "Subject":  "Daily Cust Short file to Exante",
+        "ExpectedTime":  "9:06 AM",
         "ReceivedTime":  "12/9/2026 5:15 AM",
         "Status":  "Present",
         "SortTime":  315.45
@@ -887,6 +887,13 @@
         "ReceivedTime":  "12/9/2026 12:06 PM",
         "Status":  "Present",
         "SortTime":  726.18333333333339
+    },
+    {
+        "Subject":  "Daily DIVFT DIVNRA Activity",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/9/2026 12:26 PM",
+        "Status":  "Present",
+        "SortTime":  746.7166666666667
     },
     {
         "Subject":  "ACATS GENERATED Batch",
