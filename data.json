@@ -196,6 +196,20 @@
         "SortTime":  220.20000000000002
     },
     {
+        "Subject":  "MAXIT Upload Report for Capital",
+        "ExpectedTime":  "5:59 AM",
+        "ReceivedTime":  "12/9/2026 3:41 AM",
+        "Status":  "Present",
+        "SortTime":  221.95000000000002
+    },
+    {
+        "Subject":  "DAILY CASH ACCT SD REPORT",
+        "ExpectedTime":  "3:45 AM",
+        "ReceivedTime":  "12/9/2026 3:45 AM",
+        "Status":  "Present",
+        "SortTime":  225.91666666666666
+    },
+    {
         "Subject":  "ALERT NVSTR file s missing issue s",
         "ExpectedTime":  "1:30 AM",
         "ReceivedTime":  "",
