@@ -63,14 +63,14 @@
         "SortTime":  160.6
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "Success Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/9/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.25
     },
     {
-        "Subject":  "Success Master Account Profile File",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/9/2026 3:00 AM",
         "Status":  "Present",
@@ -161,11 +161,11 @@
         "SortTime":  190.20000000000002
     },
     {
-        "Subject":  "RECOVERED NVSTR files now available",
-        "ExpectedTime":  "1:55 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "Subject":  "SUCCESS File Download",
+        "ExpectedTime":  "5:44 AM",
+        "ReceivedTime":  "12/9/2026 3:15 AM",
+        "Status":  "Present",
+        "SortTime":  195.20000000000002
     },
     {
         "Subject":  "ALERT NVSTR file s missing issue s",
@@ -175,8 +175,22 @@
         "SortTime":  999999
     },
     {
+        "Subject":  "RECOVERED NVSTR files now available",
+        "ExpectedTime":  "1:55 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
         "Subject":  "MAXIT Upload Report",
         "ExpectedTime":  "2:47 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
+        "Subject":  "FAILURE File Transfer Issue",
+        "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
