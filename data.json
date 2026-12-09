@@ -63,14 +63,14 @@
         "SortTime":  160.6
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "Success Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/9/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.25
     },
     {
-        "Subject":  "Success Master Account Profile File",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/9/2026 3:00 AM",
         "Status":  "Present",
@@ -719,6 +719,48 @@
         "ReceivedTime":  "12/9/2026 7:30 AM",
         "Status":  "Present",
         "SortTime":  450.2166666666667
+    },
+    {
+        "Subject":  "Eventus Upload Status",
+        "ExpectedTime":  "8:00 AM",
+        "ReceivedTime":  "12/9/2026 8:00 AM",
+        "Status":  "Present",
+        "SortTime":  480.26666666666665
+    },
+    {
+        "Subject":  "Matrix TradeBlazer Fixed Income c Stock Record",
+        "ExpectedTime":  "3:43 PM",
+        "ReceivedTime":  "12/9/2026 8:00 AM",
+        "Status":  "Present",
+        "SortTime":  480.26666666666665
+    },
+    {
+        "Subject":  "Daily c Report",
+        "ExpectedTime":  "8:00 AM",
+        "ReceivedTime":  "12/9/2026 8:00 AM",
+        "Status":  "Present",
+        "SortTime":  480.3
+    },
+    {
+        "Subject":  "Daily Exercise and Assignment of GDN",
+        "ExpectedTime":  "8:00 AM",
+        "ReceivedTime":  "12/9/2026 8:00 AM",
+        "Status":  "Present",
+        "SortTime":  480.48333333333335
+    },
+    {
+        "Subject":  "SUCCESS Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "9:37 PM",
+        "ReceivedTime":  "12/9/2026 8:00 AM",
+        "Status":  "Present",
+        "SortTime":  480.93333333333334
+    },
+    {
+        "Subject":  "Moneyline Report",
+        "ExpectedTime":  "8:01 AM",
+        "ReceivedTime":  "12/9/2026 8:01 AM",
+        "Status":  "Present",
+        "SortTime":  481.28333333333336
     },
     {
         "Subject":  "Daily OTC File",
