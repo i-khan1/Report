@@ -294,11 +294,11 @@
         "SortTime":  260.25
     },
     {
-        "Subject":  "ALERT NVSTR file s missing issue s",
-        "ExpectedTime":  "1:30 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "Subject":  "MAXIT Upload Report",
+        "ExpectedTime":  "2:47 AM",
+        "ReceivedTime":  "12/9/2026 4:25 AM",
+        "Status":  "Present",
+        "SortTime":  265.73333333333335
     },
     {
         "Subject":  "RECOVERED NVSTR files now available",
@@ -308,8 +308,8 @@
         "SortTime":  999999
     },
     {
-        "Subject":  "MAXIT Upload Report",
-        "ExpectedTime":  "2:47 AM",
+        "Subject":  "ALERT NVSTR file s missing issue s",
+        "ExpectedTime":  "1:30 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
