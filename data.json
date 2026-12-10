@@ -70,14 +70,14 @@
         "SortTime":  180.3
     },
     {
-        "Subject":  "Daily ETB to GTN Middle East",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/10/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.3
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "Daily ETB to GTN Middle East",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/10/2026 3:00 AM",
         "Status":  "Present",
@@ -215,6 +215,62 @@
         "ReceivedTime":  "12/10/2026 3:55 AM",
         "Status":  "Present",
         "SortTime":  235.13333333333333
+    },
+    {
+        "Subject":  "Daily OTC File",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.3
+    },
+    {
+        "Subject":  "Daily OTC File",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.3
+    },
+    {
+        "Subject":  "Daily Activity File to Ambrus",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.35
+    },
+    {
+        "Subject":  "Daily OTC File to GTN America",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.35
+    },
+    {
+        "Subject":  "Daily SOD ETB File to Blackwell Global Investments",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.5
+    },
+    {
+        "Subject":  "Daily SOD ETB File to GTN America",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:00 AM",
+        "Status":  "Present",
+        "SortTime":  240.55
+    },
+    {
+        "Subject":  "Daily OCC LOPR Files",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:01 AM",
+        "Status":  "Present",
+        "SortTime":  241.46666666666667
+    },
+    {
+        "Subject":  "Reconciliation Portfolio Margin COB",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/10/2026 4:01 AM",
+        "Status":  "Present",
+        "SortTime":  241.5
     },
     {
         "Subject":  "Failed Master Account Profile File",
