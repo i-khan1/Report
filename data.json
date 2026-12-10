@@ -301,6 +301,13 @@
         "SortTime":  271.01666666666665
     },
     {
+        "Subject":  "Tefra File Load SUCCESS",
+        "ExpectedTime":  "4:36 AM",
+        "ReceivedTime":  "12/10/2026 4:36 AM",
+        "Status":  "Present",
+        "SortTime":  276.11666666666667
+    },
+    {
         "Subject":  "Failed Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
