@@ -385,14 +385,14 @@
         "SortTime":  300.75
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Margin Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/10/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.8
     },
     {
-        "Subject":  "Margin Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/10/2026 5:00 AM",
         "Status":  "Present",
@@ -434,15 +434,15 @@
         "SortTime":  315.48333333333335
     },
     {
-        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
-        "ExpectedTime":  "5:15 AM",
+        "Subject":  "Daily Cust Short file to Exante",
+        "ExpectedTime":  "9:06 AM",
         "ReceivedTime":  "12/10/2026 5:15 AM",
         "Status":  "Present",
         "SortTime":  315.53333333333336
     },
     {
-        "Subject":  "Daily Cust Short file to Exante",
-        "ExpectedTime":  "9:06 AM",
+        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
+        "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/10/2026 5:15 AM",
         "Status":  "Present",
         "SortTime":  315.53333333333336
@@ -595,6 +595,27 @@
         "SortTime":  361.13333333333333
     },
     {
+        "Subject":  "Goldman s daily Assignment and Exercise File",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/10/2026 6:03 AM",
+        "Status":  "Present",
+        "SortTime":  363.78333333333336
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/10/2026 6:05 AM",
+        "Status":  "Present",
+        "SortTime":  365.01666666666665
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/10/2026 6:05 AM",
+        "Status":  "Present",
+        "SortTime":  365.18333333333334
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
@@ -604,13 +625,6 @@
     {
         "Subject":  "Failed Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "Goldman s daily Assignment and Exercise File",
-        "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
