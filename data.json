@@ -70,14 +70,14 @@
         "SortTime":  180.3
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "Daily ETB to GTN Middle East",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/10/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.3
     },
     {
-        "Subject":  "Daily ETB to GTN Middle East",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/10/2026 3:00 AM",
         "Status":  "Present",
@@ -915,6 +915,13 @@
         "ReceivedTime":  "12/10/2026 3:01 PM",
         "Status":  "Present",
         "SortTime":  901.58333333333337
+    },
+    {
+        "Subject":  "Daily Settlement Report csv",
+        "ExpectedTime":  "3:21 PM",
+        "ReceivedTime":  "12/10/2026 3:17 PM",
+        "Status":  "Present",
+        "SortTime":  917.26666666666665
     },
     {
         "Subject":  "ACATS SUCCESS Batch",
