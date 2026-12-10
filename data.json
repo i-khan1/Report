@@ -385,14 +385,14 @@
         "SortTime":  300.75
     },
     {
-        "Subject":  "Margin Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/10/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.8
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Margin Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/10/2026 5:00 AM",
         "Status":  "Present",
@@ -775,6 +775,13 @@
         "ReceivedTime":  "12/10/2026 8:30 AM",
         "Status":  "Present",
         "SortTime":  510.5
+    },
+    {
+        "Subject":  "AVSC Journal File",
+        "ExpectedTime":  "8:45 AM",
+        "ReceivedTime":  "12/10/2026 8:45 AM",
+        "Status":  "Present",
+        "SortTime":  525.7166666666667
     },
     {
         "Subject":  "FAILED Egret File Upload",
