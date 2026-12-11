@@ -553,13 +553,6 @@
         "SortTime":  362.16666666666669
     },
     {
-        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
-        "ExpectedTime":  "6:00 AM",
-        "ReceivedTime":  "12/11/2026 6:02 AM",
-        "Status":  "Present",
-        "SortTime":  362.2
-    },
-    {
         "Subject":  "Daily Exercise Assignment File to STRATOSPHERE CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
@@ -567,7 +560,14 @@
         "SortTime":  362.2
     },
     {
-        "Subject":  "Daily OPEXP File VCPS",
+        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
+        "ExpectedTime":  "6:00 AM",
+        "ReceivedTime":  "12/11/2026 6:02 AM",
+        "Status":  "Present",
+        "SortTime":  362.2
+    },
+    {
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
@@ -581,7 +581,7 @@
         "SortTime":  362.23333333333335
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily OPEXP File VCPS",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
@@ -831,6 +831,13 @@
         "ReceivedTime":  "12/11/2026 9:16 AM",
         "Status":  "Present",
         "SortTime":  556.11666666666667
+    },
+    {
+        "Subject":  "Daily AVSC Lifecycle File of Succession",
+        "ExpectedTime":  "9:30 AM",
+        "ReceivedTime":  "12/11/2026 9:30 AM",
+        "Status":  "Present",
+        "SortTime":  570.4666666666667
     },
     {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
