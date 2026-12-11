@@ -574,14 +574,14 @@
         "SortTime":  362.23333333333335
     },
     {
-        "Subject":  "Daily OPEXP File VCPS",
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
         "SortTime":  362.23333333333335
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily OPEXP File VCPS",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
@@ -719,6 +719,13 @@
         "ReceivedTime":  "12/11/2026 7:21 AM",
         "Status":  "Present",
         "SortTime":  441.75
+    },
+    {
+        "Subject":  "OPNSACOB",
+        "ExpectedTime":  "7:30 AM",
+        "ReceivedTime":  "12/11/2026 7:30 AM",
+        "Status":  "Present",
+        "SortTime":  450.26666666666665
     },
     {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
