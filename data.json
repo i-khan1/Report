@@ -567,6 +567,13 @@
         "SortTime":  362.2
     },
     {
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "ExpectedTime":  "6:00 AM",
+        "ReceivedTime":  "12/11/2026 6:02 AM",
+        "Status":  "Present",
+        "SortTime":  362.23333333333335
+    },
+    {
         "Subject":  "Daily OPEXP File VCPS",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
@@ -575,13 +582,6 @@
     },
     {
         "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
-        "ExpectedTime":  "6:00 AM",
-        "ReceivedTime":  "12/11/2026 6:02 AM",
-        "Status":  "Present",
-        "SortTime":  362.23333333333335
-    },
-    {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
@@ -712,6 +712,13 @@
         "ReceivedTime":  "12/11/2026 7:15 AM",
         "Status":  "Present",
         "SortTime":  435.40000000000003
+    },
+    {
+        "Subject":  "Exercise and Assignment file for VCLT",
+        "ExpectedTime":  "7:21 AM",
+        "ReceivedTime":  "12/11/2026 7:21 AM",
+        "Status":  "Present",
+        "SortTime":  441.75
     },
     {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
