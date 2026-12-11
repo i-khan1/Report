@@ -525,15 +525,15 @@
         "SortTime":  360.23333333333335
     },
     {
-        "Subject":  "IONIC Daily Short Interest Report",
-        "ExpectedTime":  "6:00 AM",
+        "Subject":  "Daily VCLT BMSY Buys Reports",
+        "ExpectedTime":  "6:02 AM",
         "ReceivedTime":  "12/11/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.25
     },
     {
-        "Subject":  "Daily VCLT BMSY Buys Reports",
-        "ExpectedTime":  "6:02 AM",
+        "Subject":  "IONIC Daily Short Interest Report",
+        "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.25
@@ -985,6 +985,13 @@
         "ReceivedTime":  "12/11/2026 4:50 PM",
         "Status":  "Present",
         "SortTime":  1010.25
+    },
+    {
+        "Subject":  "Options File Check",
+        "ExpectedTime":  "4:55 PM",
+        "ReceivedTime":  "12/11/2026 4:55 PM",
+        "Status":  "Present",
+        "SortTime":  1015.6333333333333
     },
     {
         "Subject":  "DVP Open Items Report for",
