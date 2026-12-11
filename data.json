@@ -154,6 +154,13 @@
         "SortTime":  185.83333333333334
     },
     {
+        "Subject":  "When Issued Report for",
+        "ExpectedTime":  "5:32 AM",
+        "ReceivedTime":  "12/11/2026 3:10 AM",
+        "Status":  "Present",
+        "SortTime":  190.26666666666668
+    },
+    {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
