@@ -553,14 +553,14 @@
         "SortTime":  362.16666666666669
     },
     {
-        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
+        "Subject":  "Daily Exercise Assignment File to STRATOSPHERE CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
         "SortTime":  362.2
     },
     {
-        "Subject":  "Daily Exercise Assignment File to STRATOSPHERE CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
@@ -574,14 +574,14 @@
         "SortTime":  362.23333333333335
     },
     {
-        "Subject":  "Daily OPEXP File VCPS",
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
         "SortTime":  362.23333333333335
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily OPEXP File VCPS",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
@@ -901,6 +901,13 @@
         "ReceivedTime":  "12/11/2026 1:06 PM",
         "Status":  "Present",
         "SortTime":  786.18333333333339
+    },
+    {
+        "Subject":  "Float Analysis File Not Found NVSTR",
+        "ExpectedTime":  "1:56 PM",
+        "ReceivedTime":  "12/11/2026 1:56 PM",
+        "Status":  "Present",
+        "SortTime":  836.5
     },
     {
         "Subject":  "DVP Open Items Report for",
