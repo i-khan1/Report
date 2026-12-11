@@ -301,6 +301,13 @@
         "SortTime":  276.16666666666669
     },
     {
+        "Subject":  "Daily SOD Files to MECO Markets Limited",
+        "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "12/11/2026 4:40 AM",
+        "Status":  "Present",
+        "SortTime":  280.28333333333336
+    },
+    {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
@@ -310,13 +317,6 @@
     {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "Daily SOD Files to MECO Markets Limited",
-        "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
