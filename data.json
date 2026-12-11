@@ -553,14 +553,14 @@
         "SortTime":  362.16666666666669
     },
     {
-        "Subject":  "Daily Exercise Assignment File to STRATOSPHERE CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
         "SortTime":  362.2
     },
     {
-        "Subject":  "Daily Exercise Assignment File to GALLOWAY CAPITAL LP",
+        "Subject":  "Daily Exercise Assignment File to STRATOSPHERE CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/11/2026 6:02 AM",
         "Status":  "Present",
@@ -789,6 +789,13 @@
         "ReceivedTime":  "12/11/2026 8:30 AM",
         "Status":  "Present",
         "SortTime":  510.28333333333336
+    },
+    {
+        "Subject":  "AVSC Journal File",
+        "ExpectedTime":  "8:45 AM",
+        "ReceivedTime":  "12/11/2026 8:45 AM",
+        "Status":  "Present",
+        "SortTime":  525.8
     },
     {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
