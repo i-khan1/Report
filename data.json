@@ -236,5 +236,12 @@
         "ReceivedTime":  "12/14/2026 4:20 AM",
         "Status":  "Present",
         "SortTime":  260.26666666666665
+    },
+    {
+        "Subject":  "Tefra File Load SUCCESS",
+        "ExpectedTime":  "4:36 AM",
+        "ReceivedTime":  "12/14/2026 4:36 AM",
+        "Status":  "Present",
+        "SortTime":  276.2166666666667
     }
 ]
