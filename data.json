@@ -63,14 +63,14 @@
         "SortTime":  180.25
     },
     {
-        "Subject":  "Success Master Account Profile File",
+        "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/14/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.26666666666668
     },
     {
-        "Subject":  "SUCCESS Egret File Upload",
+        "Subject":  "Success Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/14/2026 3:00 AM",
         "Status":  "Present",
@@ -579,6 +579,27 @@
         "ReceivedTime":  "12/14/2026 6:33 AM",
         "Status":  "Present",
         "SortTime":  393.75
+    },
+    {
+        "Subject":  "Stock VS Borrow File",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/14/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.15000000000003
+    },
+    {
+        "Subject":  "SUCCESS Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "9:37 PM",
+        "ReceivedTime":  "12/14/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.41666666666669
+    },
+    {
+        "Subject":  "Daily SOD to Acumen Global",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/14/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.53333333333336
     },
     {
         "Subject":  "Daily DIVFT DIVNRA Activity",
