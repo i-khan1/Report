@@ -861,6 +861,13 @@
         "SortTime":  1015.7
     },
     {
+        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
+        "ExpectedTime":  "5:02 PM",
+        "ReceivedTime":  "12/14/2026 5:02 PM",
+        "Status":  "Present",
+        "SortTime":  1022.9
+    },
+    {
         "Subject":  "QDB Archive Coverage All Months Present",
         "ExpectedTime":  "3:46 PM",
         "ReceivedTime":  "",
@@ -896,6 +903,13 @@
         "SortTime":  999999
     },
     {
+        "Subject":  "ACATS ALERT Invalid confirmation Batch",
+        "ExpectedTime":  "3:54 PM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
         "Subject":  "ACATS RECOVERED Batch",
         "ExpectedTime":  "3:55 PM",
         "ReceivedTime":  "",
@@ -903,8 +917,8 @@
         "SortTime":  999999
     },
     {
-        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
-        "ExpectedTime":  "5:02 PM",
+        "Subject":  "Succession Options File Check",
+        "ExpectedTime":  "5:07 PM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
@@ -912,13 +926,6 @@
     {
         "Subject":  "Daily Activity Report for IEB",
         "ExpectedTime":  "4:50 PM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "ACATS ALERT Invalid confirmation Batch",
-        "ExpectedTime":  "3:54 PM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
