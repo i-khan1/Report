@@ -63,14 +63,14 @@
         "SortTime":  180.25
     },
     {
-        "Subject":  "SUCCESS Egret File Upload",
+        "Subject":  "Success Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/14/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.26666666666668
     },
     {
-        "Subject":  "Success Master Account Profile File",
+        "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/14/2026 3:00 AM",
         "Status":  "Present",
@@ -441,15 +441,15 @@
         "SortTime":  360.18333333333334
     },
     {
-        "Subject":  "Weekly BMSY Account Profile Reports",
-        "ExpectedTime":  "6:00 AM",
+        "Subject":  "Daily VCLT BMSY Buys Reports",
+        "ExpectedTime":  "6:02 AM",
         "ReceivedTime":  "12/14/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.25
     },
     {
-        "Subject":  "Daily VCLT BMSY Buys Reports",
-        "ExpectedTime":  "6:02 AM",
+        "Subject":  "Weekly BMSY Account Profile Reports",
+        "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/14/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.25
@@ -803,6 +803,20 @@
         "ReceivedTime":  "12/14/2026 2:56 PM",
         "Status":  "Present",
         "SortTime":  896.30000000000007
+    },
+    {
+        "Subject":  "DVP Open Items Report at Velocity Clearing",
+        "ExpectedTime":  "3:00 PM",
+        "ReceivedTime":  "12/14/2026 3:01 PM",
+        "Status":  "Present",
+        "SortTime":  901.05000000000007
+    },
+    {
+        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
+        "ExpectedTime":  "2:16 PM",
+        "ReceivedTime":  "12/14/2026 3:01 PM",
+        "Status":  "Present",
+        "SortTime":  901.41666666666663
     },
     {
         "Subject":  "ACATS GENERATED Batch",
