@@ -294,14 +294,14 @@
         "SortTime":  300.4666666666667
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "BONY Posision File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/14/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.6
     },
     {
-        "Subject":  "BONY Posision File",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/14/2026 5:00 AM",
         "Status":  "Present",
@@ -341,6 +341,13 @@
         "ReceivedTime":  "12/14/2026 5:01 AM",
         "Status":  "Present",
         "SortTime":  301.01666666666665
+    },
+    {
+        "Subject":  "Daily Exercise Assignment Report for Capital",
+        "ExpectedTime":  "5:05 AM",
+        "ReceivedTime":  "12/14/2026 5:05 AM",
+        "Status":  "Present",
+        "SortTime":  305.13333333333333
     },
     {
         "Subject":  "Daily DIVFT DIVNRA Activity",
