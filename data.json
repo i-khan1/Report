@@ -350,14 +350,14 @@
         "SortTime":  305.13333333333333
     },
     {
-        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
+        "Subject":  "Daily Cust Short file to Hexstone Capital LLC",
         "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/14/2026 5:15 AM",
         "Status":  "Present",
         "SortTime":  315.41666666666669
     },
     {
-        "Subject":  "Daily Cust Short file to Hexstone Capital LLC",
+        "Subject":  "Daily Cust Short file to Evergreen Capital Management LLC and Greenle Partners LLC",
         "ExpectedTime":  "5:15 AM",
         "ReceivedTime":  "12/14/2026 5:15 AM",
         "Status":  "Present",
@@ -390,6 +390,13 @@
         "ReceivedTime":  "12/14/2026 5:30 AM",
         "Status":  "Present",
         "SortTime":  330.36666666666667
+    },
+    {
+        "Subject":  "Need To Borrow Report and REGSHO PDF",
+        "ExpectedTime":  "9:29 AM",
+        "ReceivedTime":  "12/14/2026 5:33 AM",
+        "Status":  "Present",
+        "SortTime":  333.11666666666667
     },
     {
         "Subject":  "Daily DIVFT DIVNRA Activity",
