@@ -294,14 +294,14 @@
         "SortTime":  300.4666666666667
     },
     {
-        "Subject":  "BONY Posision File",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/14/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.6
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "BONY Posision File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/14/2026 5:00 AM",
         "Status":  "Present",
@@ -516,6 +516,20 @@
         "ReceivedTime":  "12/14/2026 6:02 AM",
         "Status":  "Present",
         "SortTime":  362.55
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/14/2026 6:06 AM",
+        "Status":  "Present",
+        "SortTime":  366.91666666666669
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/14/2026 6:07 AM",
+        "Status":  "Present",
+        "SortTime":  367.2166666666667
     },
     {
         "Subject":  "Daily Cust Short Int file for Alta",
