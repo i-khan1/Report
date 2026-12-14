@@ -294,14 +294,14 @@
         "SortTime":  300.4666666666667
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "BONY Posision File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/14/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.6
     },
     {
-        "Subject":  "BONY Posision File",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/14/2026 5:00 AM",
         "Status":  "Present",
@@ -670,6 +670,20 @@
         "ReceivedTime":  "12/14/2026 8:06 AM",
         "Status":  "Present",
         "SortTime":  486.4666666666667
+    },
+    {
+        "Subject":  "Daily c Report",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/14/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.25
+    },
+    {
+        "Subject":  "Fixed Income Inteliclear Trial Balance",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/14/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.25
     },
     {
         "Subject":  "TradeBlazer Reports",
