@@ -159,5 +159,26 @@
         "ReceivedTime":  "12/15/2026 3:26 AM",
         "Status":  "Present",
         "SortTime":  206.15
+    },
+    {
+        "Subject":  "Daily SOD Files to ASB Bank Corp",
+        "ExpectedTime":  "5:09 AM",
+        "ReceivedTime":  "12/15/2026 3:26 AM",
+        "Status":  "Present",
+        "SortTime":  206.98333333333335
+    },
+    {
+        "Subject":  "Daily SOD ETB File to Galloway Capital LP",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/15/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.26666666666668
+    },
+    {
+        "Subject":  "Daily SOD ETB File to QUICK CAPITAL LLC",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/15/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.6
     }
 ]
