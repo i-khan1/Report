@@ -763,6 +763,20 @@
         "SortTime":  481.06666666666666
     },
     {
+        "Subject":  "Daily SOD to BitDelta Limited",
+        "ExpectedTime":  "8:05 AM",
+        "ReceivedTime":  "12/15/2026 8:05 AM",
+        "Status":  "Present",
+        "SortTime":  485.26666666666665
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/15/2026 8:06 AM",
+        "Status":  "Present",
+        "SortTime":  486.35
+    },
+    {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
         "ExpectedTime":  "6:44 AM",
         "ReceivedTime":  "",
