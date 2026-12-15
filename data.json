@@ -819,6 +819,20 @@
         "SortTime":  546.41666666666663
     },
     {
+        "Subject":  "PM Reports V Horizon Notifications",
+        "ExpectedTime":  "9:10 AM",
+        "ReceivedTime":  "12/15/2026 9:12 AM",
+        "Status":  "Present",
+        "SortTime":  552.05000000000007
+    },
+    {
+        "Subject":  "Daily Activity Report to Ambrus Sundial",
+        "ExpectedTime":  "9:16 AM",
+        "ReceivedTime":  "12/15/2026 9:16 AM",
+        "Status":  "Present",
+        "SortTime":  556.2
+    },
+    {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
         "ExpectedTime":  "6:44 AM",
         "ReceivedTime":  "",
@@ -828,13 +842,6 @@
     {
         "Subject":  "FAILED Fixed Income Risk Master Summary Report",
         "ExpectedTime":  "7:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "PM Reports V Horizon Notifications",
-        "ExpectedTime":  "9:10 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
