@@ -1022,6 +1022,13 @@
         "SortTime":  1050.3166666666666
     },
     {
+        "Subject":  "Daily ETB File to Trading",
+        "ExpectedTime":  "6:10 PM",
+        "ReceivedTime":  "12/15/2026 6:10 PM",
+        "Status":  "Present",
+        "SortTime":  1090.2666666666667
+    },
+    {
         "Subject":  "iClear PROD to UAT Account Sync Completed",
         "ExpectedTime":  "11:46 AM",
         "ReceivedTime":  "",
