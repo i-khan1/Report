@@ -882,6 +882,27 @@
         "SortTime":  720.25
     },
     {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/15/2026 12:04 PM",
+        "Status":  "Present",
+        "SortTime":  724.26666666666665
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/15/2026 12:04 PM",
+        "Status":  "Present",
+        "SortTime":  724.4666666666667
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/15/2026 12:06 PM",
+        "Status":  "Present",
+        "SortTime":  726.16666666666663
+    },
+    {
         "Subject":  "DVP Open Items Report for",
         "ExpectedTime":  "12:00 PM",
         "ReceivedTime":  "",
