@@ -945,6 +945,13 @@
         "SortTime":  900.80000000000007
     },
     {
+        "Subject":  "Daily Settlement Report csv",
+        "ExpectedTime":  "3:21 PM",
+        "ReceivedTime":  "12/15/2026 3:17 PM",
+        "Status":  "Present",
+        "SortTime":  917.73333333333335
+    },
+    {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
         "ExpectedTime":  "6:44 AM",
         "ReceivedTime":  "",
