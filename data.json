@@ -364,14 +364,14 @@
         "SortTime":  300.55
     },
     {
-        "Subject":  "Daily SOD VCPS Files For Navcon",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/16/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.55
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "Daily SOD VCPS Files For Navcon",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/16/2026 5:00 AM",
         "Status":  "Present",
@@ -838,6 +838,20 @@
         "ReceivedTime":  "12/16/2026 8:23 AM",
         "Status":  "Present",
         "SortTime":  503.91666666666669
+    },
+    {
+        "Subject":  "Daily c Report",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/16/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.2166666666667
+    },
+    {
+        "Subject":  "Fixed Income Inteliclear Trial Balance",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/16/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.28333333333336
     },
     {
         "Subject":  "FAILED Fixed Income Risk Master Summary Report",
