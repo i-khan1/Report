@@ -364,14 +364,14 @@
         "SortTime":  300.55
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "Daily SOD VCPS Files For Navcon",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/16/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.55
     },
     {
-        "Subject":  "Daily SOD VCPS Files For Navcon",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/16/2026 5:00 AM",
         "Status":  "Present",
@@ -985,6 +985,13 @@
         "ReceivedTime":  "12/16/2026 2:56 PM",
         "Status":  "Present",
         "SortTime":  896.13333333333333
+    },
+    {
+        "Subject":  "DVP Open Items Report at Velocity Clearing",
+        "ExpectedTime":  "3:00 PM",
+        "ReceivedTime":  "12/16/2026 3:01 PM",
+        "Status":  "Present",
+        "SortTime":  901.30000000000007
     },
     {
         "Subject":  "DVP Open Items Report for",
