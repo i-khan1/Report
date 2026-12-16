@@ -1036,6 +1036,13 @@
         "SortTime":  1015.7
     },
     {
+        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
+        "ExpectedTime":  "5:02 PM",
+        "ReceivedTime":  "12/16/2026 5:01 PM",
+        "Status":  "Present",
+        "SortTime":  1021.8333333333334
+    },
+    {
         "Subject":  "ACATS SUCCESS Batch",
         "ExpectedTime":  "10:52 AM",
         "ReceivedTime":  "",
