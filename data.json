@@ -518,6 +518,55 @@
         "SortTime":  346.6
     },
     {
+        "Subject":  "Finance Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/16/2026 5:51 AM",
+        "Status":  "Present",
+        "SortTime":  351.3
+    },
+    {
+        "Subject":  "Risk Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/16/2026 5:51 AM",
+        "Status":  "Present",
+        "SortTime":  351.33333333333331
+    },
+    {
+        "Subject":  "New Account Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/16/2026 5:51 AM",
+        "Status":  "Present",
+        "SortTime":  351.35
+    },
+    {
+        "Subject":  "OIR and REGSHO Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/16/2026 5:51 AM",
+        "Status":  "Present",
+        "SortTime":  351.35
+    },
+    {
+        "Subject":  "Margin Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/16/2026 5:51 AM",
+        "Status":  "Present",
+        "SortTime":  351.38333333333333
+    },
+    {
+        "Subject":  "Compliance Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/16/2026 5:51 AM",
+        "Status":  "Present",
+        "SortTime":  351.38333333333333
+    },
+    {
+        "Subject":  "Options Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/16/2026 5:51 AM",
+        "Status":  "Present",
+        "SortTime":  351.40000000000003
+    },
+    {
         "Subject":  "Daily DIVFT DIVNRA Activity",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "",
