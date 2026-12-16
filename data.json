@@ -1057,6 +1057,20 @@
         "SortTime":  1030.25
     },
     {
+        "Subject":  "Daily ETB File to Eduardo",
+        "ExpectedTime":  "5:30 PM",
+        "ReceivedTime":  "12/16/2026 5:30 PM",
+        "Status":  "Present",
+        "SortTime":  1050.2166666666667
+    },
+    {
+        "Subject":  "Daily ETB File to Augustus",
+        "ExpectedTime":  "5:31 PM",
+        "ReceivedTime":  "12/16/2026 5:30 PM",
+        "Status":  "Present",
+        "SortTime":  1050.2333333333333
+    },
+    {
         "Subject":  "ACATS SUCCESS Batch",
         "ExpectedTime":  "10:52 AM",
         "ReceivedTime":  "",
