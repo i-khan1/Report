@@ -791,6 +791,13 @@
         "SortTime":  518.1
     },
     {
+        "Subject":  "AVSC Journal File",
+        "ExpectedTime":  "8:45 AM",
+        "ReceivedTime":  "12/17/2026 8:45 AM",
+        "Status":  "Present",
+        "SortTime":  525.7166666666667
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
