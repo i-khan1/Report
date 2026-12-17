@@ -196,8 +196,22 @@
         "SortTime":  215.33333333333334
     },
     {
+        "Subject":  "SUCCESS Egret File Upload",
+        "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "12/17/2026 3:40 AM",
+        "Status":  "Present",
+        "SortTime":  220.16666666666666
+    },
+    {
         "Subject":  "Failed Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
+        "Subject":  "FAILED Egret File Upload",
+        "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
