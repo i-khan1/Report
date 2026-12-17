@@ -798,6 +798,20 @@
         "SortTime":  525.7166666666667
     },
     {
+        "Subject":  "Daily RMS Audit History File",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/17/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.48333333333335
+    },
+    {
+        "Subject":  "Daily NTA File For Vaticine",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/17/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.88333333333333
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
