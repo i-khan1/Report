@@ -833,6 +833,13 @@
         "SortTime":  556.26666666666665
     },
     {
+        "Subject":  "Daily AVSC Lifecycle File of Succession",
+        "ExpectedTime":  "9:30 AM",
+        "ReceivedTime":  "12/17/2026 9:30 AM",
+        "Status":  "Present",
+        "SortTime":  570.75
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
