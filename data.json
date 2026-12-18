@@ -203,6 +203,13 @@
         "SortTime":  226.11666666666667
     },
     {
+        "Subject":  "Daily OTC File",
+        "ExpectedTime":  "3:50 AM",
+        "ReceivedTime":  "12/18/2026 3:50 AM",
+        "Status":  "Present",
+        "SortTime":  230.91666666666669
+    },
+    {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
