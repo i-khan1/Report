@@ -735,6 +735,20 @@
         "SortTime":  450.23333333333335
     },
     {
+        "Subject":  "Seaman SRE and IClear Daily Reconciliation",
+        "ExpectedTime":  "4:20 AM",
+        "ReceivedTime":  "12/18/2026 7:52 AM",
+        "Status":  "Present",
+        "SortTime":  472.03333333333336
+    },
+    {
+        "Subject":  "Reconciliation Portfolio Margin COB",
+        "ExpectedTime":  "4:00 AM",
+        "ReceivedTime":  "12/18/2026 7:52 AM",
+        "Status":  "Present",
+        "SortTime":  472.11666666666667
+    },
+    {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
