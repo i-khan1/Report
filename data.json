@@ -994,6 +994,13 @@
         "SortTime":  1015.6333333333333
     },
     {
+        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
+        "ExpectedTime":  "5:02 PM",
+        "ReceivedTime":  "12/18/2026 5:01 PM",
+        "Status":  "Present",
+        "SortTime":  1021.9666666666667
+    },
+    {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
