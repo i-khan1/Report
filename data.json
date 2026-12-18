@@ -966,6 +966,13 @@
         "SortTime":  960.25
     },
     {
+        "Subject":  "AllFunds Symbol Validation Report",
+        "ExpectedTime":  "7:28 PM",
+        "ReceivedTime":  "12/18/2026 4:15 PM",
+        "Status":  "Present",
+        "SortTime":  975.66666666666674
+    },
+    {
         "Subject":  "FAILED Fixed Income Risk Master Summary Report",
         "ExpectedTime":  "7:00 AM",
         "ReceivedTime":  "",
