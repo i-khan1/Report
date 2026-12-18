@@ -931,6 +931,13 @@
         "SortTime":  846.25
     },
     {
+        "Subject":  "VEL SEC DB Transaction Availability REVIEW REQUIRED Through",
+        "ExpectedTime":  "2:11 PM",
+        "ReceivedTime":  "12/18/2026 2:12 PM",
+        "Status":  "Present",
+        "SortTime":  852
+    },
+    {
         "Subject":  "HIGH BetaNXT CBRS upload failed",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
