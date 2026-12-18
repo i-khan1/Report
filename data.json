@@ -581,6 +581,20 @@
         "SortTime":  361.11666666666667
     },
     {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/18/2026 6:05 AM",
+        "Status":  "Present",
+        "SortTime":  365.7166666666667
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/18/2026 6:05 AM",
+        "Status":  "Present",
+        "SortTime":  365.93333333333334
+    },
+    {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
         "ReceivedTime":  "",
