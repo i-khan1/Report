@@ -112,6 +112,20 @@
         "SortTime":  320.55
     },
     {
+        "Subject":  "Daily LATAM Margin Report",
+        "ExpectedTime":  "10:29 AM",
+        "ReceivedTime":  "12/19/2026 6:59 AM",
+        "Status":  "Present",
+        "SortTime":  419.55
+    },
+    {
+        "Subject":  "TradeBlazer Reports",
+        "ExpectedTime":  "8:00 AM",
+        "ReceivedTime":  "12/19/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.2
+    },
+    {
         "Subject":  "Daily Activity File to Ambrus",
         "ExpectedTime":  "4:00 AM",
         "ReceivedTime":  "",
