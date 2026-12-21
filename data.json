@@ -238,14 +238,14 @@
         "SortTime":  300.23333333333335
     },
     {
-        "Subject":  "Daily Exercise and Assignment File VCPS",
+        "Subject":  "Daily Expired Options Assignments Velocity File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.33333333333331
     },
     {
-        "Subject":  "Daily Expired Options Assignments Velocity File",
+        "Subject":  "Daily Exercise and Assignment File VCPS",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
@@ -273,13 +273,6 @@
         "SortTime":  300.40000000000003
     },
     {
-        "Subject":  "New Account Reports",
-        "ExpectedTime":  "5:00 AM",
-        "ReceivedTime":  "12/21/2026 5:00 AM",
-        "Status":  "Present",
-        "SortTime":  300.43333333333334
-    },
-    {
         "Subject":  "Options Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
@@ -287,7 +280,14 @@
         "SortTime":  300.43333333333334
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "New Account Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/21/2026 5:00 AM",
+        "Status":  "Present",
+        "SortTime":  300.43333333333334
+    },
+    {
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
@@ -301,7 +301,7 @@
         "SortTime":  300.45
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
@@ -684,6 +684,13 @@
         "ReceivedTime":  "12/21/2026 9:00 AM",
         "Status":  "Present",
         "SortTime":  540.2166666666667
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/21/2026 9:06 AM",
+        "Status":  "Present",
+        "SortTime":  546.33333333333337
     },
     {
         "Subject":  "Daily DIVFT DIVNRA Activity",
