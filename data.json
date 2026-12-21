@@ -455,14 +455,14 @@
         "SortTime":  360.38333333333333
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/21/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.68333333333334
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/21/2026 6:00 AM",
         "Status":  "Present",
@@ -691,6 +691,13 @@
         "ReceivedTime":  "12/21/2026 9:06 AM",
         "Status":  "Present",
         "SortTime":  546.33333333333337
+    },
+    {
+        "Subject":  "PM Reports V Horizon Notifications",
+        "ExpectedTime":  "9:10 AM",
+        "ReceivedTime":  "12/21/2026 9:10 AM",
+        "Status":  "Present",
+        "SortTime":  550.88333333333333
     },
     {
         "Subject":  "Daily DIVFT DIVNRA Activity",
