@@ -511,14 +511,14 @@
         "SortTime":  368.16666666666669
     },
     {
-        "Subject":  "Velocity Fixed Income Net Cap Repo",
+        "Subject":  "Velocity Fixed Income Repo Daily P L",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/21/2026 6:15 AM",
         "Status":  "Present",
         "SortTime":  375.2166666666667
     },
     {
-        "Subject":  "Velocity Fixed Income Repo Daily P L",
+        "Subject":  "Velocity Fixed Income Net Cap Repo",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/21/2026 6:15 AM",
         "Status":  "Present",
@@ -656,6 +656,20 @@
         "ReceivedTime":  "12/21/2026 8:06 AM",
         "Status":  "Present",
         "SortTime":  486.13333333333333
+    },
+    {
+        "Subject":  "Daily c Report",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/21/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.25
+    },
+    {
+        "Subject":  "Fixed Income Inteliclear Trial Balance",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/21/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.28333333333336
     },
     {
         "Subject":  "Daily DIVFT DIVNRA Activity",
