@@ -273,13 +273,6 @@
         "SortTime":  300.40000000000003
     },
     {
-        "Subject":  "Options Reports",
-        "ExpectedTime":  "5:00 AM",
-        "ReceivedTime":  "12/21/2026 5:00 AM",
-        "Status":  "Present",
-        "SortTime":  300.43333333333334
-    },
-    {
         "Subject":  "New Account Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
@@ -287,14 +280,21 @@
         "SortTime":  300.43333333333334
     },
     {
-        "Subject":  "BONY Posision File",
+        "Subject":  "Options Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/21/2026 5:00 AM",
+        "Status":  "Present",
+        "SortTime":  300.43333333333334
+    },
+    {
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.45
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "BONY Posision File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
@@ -670,6 +670,13 @@
         "ReceivedTime":  "12/21/2026 8:30 AM",
         "Status":  "Present",
         "SortTime":  510.28333333333336
+    },
+    {
+        "Subject":  "AVSC Journal File",
+        "ExpectedTime":  "8:45 AM",
+        "ReceivedTime":  "12/21/2026 8:45 AM",
+        "Status":  "Present",
+        "SortTime":  525.9
     },
     {
         "Subject":  "Daily DIVFT DIVNRA Activity",
