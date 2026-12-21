@@ -238,14 +238,14 @@
         "SortTime":  300.23333333333335
     },
     {
-        "Subject":  "Daily Exercise and Assignment File VCPS",
+        "Subject":  "Daily Expired Options Assignments Velocity File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.33333333333331
     },
     {
-        "Subject":  "Daily Expired Options Assignments Velocity File",
+        "Subject":  "Daily Exercise and Assignment File VCPS",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
@@ -287,6 +287,13 @@
         "SortTime":  300.43333333333334
     },
     {
+        "Subject":  "OIR and REGSHO Reports",
+        "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "12/21/2026 5:00 AM",
+        "Status":  "Present",
+        "SortTime":  300.45
+    },
+    {
         "Subject":  "BONY Posision File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
@@ -295,13 +302,6 @@
     },
     {
         "Subject":  "Compliance Reports",
-        "ExpectedTime":  "5:00 AM",
-        "ReceivedTime":  "12/21/2026 5:00 AM",
-        "Status":  "Present",
-        "SortTime":  300.45
-    },
-    {
-        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/21/2026 5:00 AM",
         "Status":  "Present",
@@ -455,14 +455,14 @@
         "SortTime":  360.38333333333333
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/21/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.68333333333334
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/21/2026 6:00 AM",
         "Status":  "Present",
@@ -551,6 +551,27 @@
         "ReceivedTime":  "12/21/2026 6:32 AM",
         "Status":  "Present",
         "SortTime":  392.61666666666667
+    },
+    {
+        "Subject":  "Stock VS Borrow File",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/21/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.2
+    },
+    {
+        "Subject":  "Daily SOD to Acumen Global",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/21/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.35
+    },
+    {
+        "Subject":  "SUCCESS Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "9:37 PM",
+        "ReceivedTime":  "12/21/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.36666666666667
     },
     {
         "Subject":  "Daily Cash Account and Reg SHO Report",
