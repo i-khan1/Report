@@ -455,14 +455,14 @@
         "SortTime":  360.38333333333333
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/21/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.68333333333334
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/21/2026 6:00 AM",
         "Status":  "Present",
@@ -803,6 +803,13 @@
         "ReceivedTime":  "12/21/2026 3:00 PM",
         "Status":  "Present",
         "SortTime":  900.7833333333333
+    },
+    {
+        "Subject":  "Daily Settlement Report csv",
+        "ExpectedTime":  "3:21 PM",
+        "ReceivedTime":  "12/21/2026 3:17 PM",
+        "Status":  "Present",
+        "SortTime":  917.2833333333333
     },
     {
         "Subject":  "DVP Open Items Report for",
