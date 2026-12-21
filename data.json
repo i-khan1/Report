@@ -847,6 +847,13 @@
         "SortTime":  1015.6666666666667
     },
     {
+        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
+        "ExpectedTime":  "5:02 PM",
+        "ReceivedTime":  "12/21/2026 5:01 PM",
+        "Status":  "Present",
+        "SortTime":  1021.7166666666667
+    },
+    {
         "Subject":  "QDB Archive Monthly Counts REVIEW REQUIRED UNVERIFIED MONTHS",
         "ExpectedTime":  "4:17 PM",
         "ReceivedTime":  "",
