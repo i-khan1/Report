@@ -168,6 +168,13 @@
         "SortTime":  210.36666666666667
     },
     {
+        "Subject":  "VCVW OvernightSilexxPosition File Status SUCCESS",
+        "ExpectedTime":  "4:28 AM",
+        "ReceivedTime":  "12/22/2026 3:35 AM",
+        "Status":  "Present",
+        "SortTime":  215.3
+    },
+    {
         "Subject":  "FAILURE File Not Available on SFTP",
         "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
