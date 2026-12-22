@@ -588,14 +588,14 @@
         "SortTime":  365.1
     },
     {
-        "Subject":  "Velocity Fixed Income Net Cap Repo",
+        "Subject":  "Velocity Fixed Income Repo Daily P L",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/22/2026 6:15 AM",
         "Status":  "Present",
         "SortTime":  375.48333333333335
     },
     {
-        "Subject":  "Velocity Fixed Income Repo Daily P L",
+        "Subject":  "Velocity Fixed Income Net Cap Repo",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/22/2026 6:15 AM",
         "Status":  "Present",
@@ -978,6 +978,20 @@
         "ReceivedTime":  "12/22/2026 5:12 PM",
         "Status":  "Present",
         "SortTime":  1032.2833333333333
+    },
+    {
+        "Subject":  "Daily ETB File to Augustus",
+        "ExpectedTime":  "5:31 PM",
+        "ReceivedTime":  "12/22/2026 5:30 PM",
+        "Status":  "Present",
+        "SortTime":  1050.2166666666667
+    },
+    {
+        "Subject":  "Daily ETB File to Eduardo",
+        "ExpectedTime":  "5:30 PM",
+        "ReceivedTime":  "12/22/2026 5:30 PM",
+        "Status":  "Present",
+        "SortTime":  1050.2333333333333
     },
     {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
