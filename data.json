@@ -588,14 +588,14 @@
         "SortTime":  365.1
     },
     {
-        "Subject":  "Velocity Fixed Income Repo Daily P L",
+        "Subject":  "Velocity Fixed Income Net Cap Repo",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/22/2026 6:15 AM",
         "Status":  "Present",
         "SortTime":  375.48333333333335
     },
     {
-        "Subject":  "Velocity Fixed Income Net Cap Repo",
+        "Subject":  "Velocity Fixed Income Repo Daily P L",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/22/2026 6:15 AM",
         "Status":  "Present",
@@ -775,6 +775,13 @@
         "ReceivedTime":  "12/22/2026 8:30 AM",
         "Status":  "Present",
         "SortTime":  510.28333333333336
+    },
+    {
+        "Subject":  "AVSC Journal File",
+        "ExpectedTime":  "8:45 AM",
+        "ReceivedTime":  "12/22/2026 8:45 AM",
+        "Status":  "Present",
+        "SortTime":  525.75
     },
     {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
