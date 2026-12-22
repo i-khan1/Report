@@ -588,14 +588,14 @@
         "SortTime":  365.1
     },
     {
-        "Subject":  "Velocity Fixed Income Repo Daily P L",
+        "Subject":  "Velocity Fixed Income Net Cap Repo",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/22/2026 6:15 AM",
         "Status":  "Present",
         "SortTime":  375.48333333333335
     },
     {
-        "Subject":  "Velocity Fixed Income Net Cap Repo",
+        "Subject":  "Velocity Fixed Income Repo Daily P L",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/22/2026 6:15 AM",
         "Status":  "Present",
@@ -693,6 +693,13 @@
         "SortTime":  426.11666666666667
     },
     {
+        "Subject":  "FAILED Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/22/2026 7:15 AM",
+        "Status":  "Present",
+        "SortTime":  435.28333333333336
+    },
+    {
         "Subject":  "QDB Transaction Availability ALL MONTHS MATCHED Through",
         "ExpectedTime":  "6:44 AM",
         "ReceivedTime":  "",
@@ -700,8 +707,8 @@
         "SortTime":  999999
     },
     {
-        "Subject":  "FAILED Fixed Income Risk Master Summary Report",
-        "ExpectedTime":  "7:00 AM",
+        "Subject":  "Guardians Report",
+        "ExpectedTime":  "7:16 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
