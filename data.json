@@ -574,6 +574,20 @@
         "SortTime":  361.15000000000003
     },
     {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/22/2026 6:04 AM",
+        "Status":  "Present",
+        "SortTime":  364.95
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/22/2026 6:05 AM",
+        "Status":  "Present",
+        "SortTime":  365.1
+    },
+    {
         "Subject":  "Goldman s daily Assignment and Exercise File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "",
