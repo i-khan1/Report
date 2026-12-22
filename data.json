@@ -175,6 +175,20 @@
         "SortTime":  215.3
     },
     {
+        "Subject":  "MAXIT Upload Report for Capital",
+        "ExpectedTime":  "5:59 AM",
+        "ReceivedTime":  "12/22/2026 3:38 AM",
+        "Status":  "Present",
+        "SortTime":  218.91666666666666
+    },
+    {
+        "Subject":  "SUCCESS Egret File Upload",
+        "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "12/22/2026 3:40 AM",
+        "Status":  "Present",
+        "SortTime":  220.18333333333334
+    },
+    {
         "Subject":  "FAILURE File Not Available on SFTP",
         "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
