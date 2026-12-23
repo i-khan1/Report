@@ -329,14 +329,14 @@
         "SortTime":  300.41666666666669
     },
     {
-        "Subject":  "Finance Reports",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.43333333333334
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "Finance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -364,14 +364,14 @@
         "SortTime":  300.6
     },
     {
-        "Subject":  "Daily SOD VCPS Files For Navcon",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.63333333333333
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Daily SOD VCPS Files For Navcon",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -852,6 +852,13 @@
         "ReceivedTime":  "12/23/2026 11:06 AM",
         "Status":  "Present",
         "SortTime":  666.30000000000007
+    },
+    {
+        "Subject":  "Daily SOD to Usmart Capital LLC",
+        "ExpectedTime":  "11:50 AM",
+        "ReceivedTime":  "12/23/2026 11:50 AM",
+        "Status":  "Present",
+        "SortTime":  710.80000000000007
     },
     {
         "Subject":  "ACATS GENERATED Batch",
