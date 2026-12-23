@@ -301,14 +301,14 @@
         "SortTime":  300.3
     },
     {
-        "Subject":  "Daily SOD VCTY CASH File",
+        "Subject":  "Daily Option Exercise Assignments File to Valuable",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.31666666666666
     },
     {
-        "Subject":  "Daily Option Exercise Assignments File to Valuable",
+        "Subject":  "Daily SOD VCTY CASH File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -364,14 +364,14 @@
         "SortTime":  300.6
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Daily SOD VCPS Files For Navcon",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.63333333333333
     },
     {
-        "Subject":  "Daily SOD VCPS Files For Navcon",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -539,14 +539,14 @@
         "SortTime":  360.53333333333336
     },
     {
-        "Subject":  "IONIC Daily Short Interest Report",
+        "Subject":  "Daily OPEXP File VCPS",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/23/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.56666666666666
     },
     {
-        "Subject":  "Daily OPEXP File VCPS",
+        "Subject":  "IONIC Daily Short Interest Report",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/23/2026 6:00 AM",
         "Status":  "Present",
@@ -796,6 +796,20 @@
         "ReceivedTime":  "12/23/2026 8:49 AM",
         "Status":  "Present",
         "SortTime":  529.55
+    },
+    {
+        "Subject":  "Daily RMS Audit History File",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/23/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.3
+    },
+    {
+        "Subject":  "Daily NTA File For Vaticine",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/23/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.73333333333335
     },
     {
         "Subject":  "FAILURE File Not Available on SFTP",
