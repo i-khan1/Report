@@ -301,14 +301,14 @@
         "SortTime":  300.3
     },
     {
-        "Subject":  "Daily Option Exercise Assignments File to Valuable",
+        "Subject":  "Daily SOD VCTY CASH File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.31666666666666
     },
     {
-        "Subject":  "Daily SOD VCTY CASH File",
+        "Subject":  "Daily Option Exercise Assignments File to Valuable",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -329,14 +329,14 @@
         "SortTime":  300.41666666666669
     },
     {
-        "Subject":  "Finance Reports",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.43333333333334
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "Finance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -901,6 +901,13 @@
         "ReceivedTime":  "12/23/2026 1:06 PM",
         "Status":  "Present",
         "SortTime":  786.13333333333333
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/23/2026 2:06 PM",
+        "Status":  "Present",
+        "SortTime":  846.15
     },
     {
         "Subject":  "ACATS SUCCESS Batch",
