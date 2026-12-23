@@ -301,14 +301,14 @@
         "SortTime":  300.3
     },
     {
-        "Subject":  "Daily SOD VCTY CASH File",
+        "Subject":  "Daily Option Exercise Assignments File to Valuable",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.31666666666666
     },
     {
-        "Subject":  "Daily Option Exercise Assignments File to Valuable",
+        "Subject":  "Daily SOD VCTY CASH File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -539,13 +539,6 @@
         "SortTime":  360.53333333333336
     },
     {
-        "Subject":  "Daily OPEXP File VCPS",
-        "ExpectedTime":  "6:00 AM",
-        "ReceivedTime":  "12/23/2026 6:00 AM",
-        "Status":  "Present",
-        "SortTime":  360.56666666666666
-    },
-    {
         "Subject":  "IONIC Daily Short Interest Report",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/23/2026 6:00 AM",
@@ -553,14 +546,21 @@
         "SortTime":  360.56666666666666
     },
     {
-        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
+        "Subject":  "Daily OPEXP File VCPS",
+        "ExpectedTime":  "6:00 AM",
+        "ReceivedTime":  "12/23/2026 6:00 AM",
+        "Status":  "Present",
+        "SortTime":  360.56666666666666
+    },
+    {
+        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/23/2026 6:00 AM",
         "Status":  "Present",
         "SortTime":  360.63333333333333
     },
     {
-        "Subject":  "Daily Exercise Assignment File to QUICK CAPITAL LLC",
+        "Subject":  "Daily Exercise Assignment MECO Markets Limited",
         "ExpectedTime":  "6:00 AM",
         "ReceivedTime":  "12/23/2026 6:00 AM",
         "Status":  "Present",
@@ -586,6 +586,20 @@
         "ReceivedTime":  "12/23/2026 6:01 AM",
         "Status":  "Present",
         "SortTime":  361.01666666666665
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/23/2026 6:05 AM",
+        "Status":  "Present",
+        "SortTime":  365.76666666666665
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/23/2026 6:05 AM",
+        "Status":  "Present",
+        "SortTime":  365.83333333333331
     },
     {
         "Subject":  "Daily Cash Account and Reg SHO Report",
