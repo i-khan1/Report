@@ -973,6 +973,13 @@
         "SortTime":  1015.6666666666667
     },
     {
+        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
+        "ExpectedTime":  "5:02 PM",
+        "ReceivedTime":  "12/23/2026 5:02 PM",
+        "Status":  "Present",
+        "SortTime":  1022.0333333333333
+    },
+    {
         "Subject":  "DVP Open Items Report for",
         "ExpectedTime":  "12:00 PM",
         "ReceivedTime":  "",
@@ -1001,15 +1008,15 @@
         "SortTime":  999999
     },
     {
-        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
-        "ExpectedTime":  "5:02 PM",
+        "Subject":  "FAILED Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "7:00 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
     },
     {
-        "Subject":  "FAILED Fixed Income Risk Master Summary Report",
-        "ExpectedTime":  "7:00 AM",
+        "Subject":  "Succession Options File Check",
+        "ExpectedTime":  "5:07 PM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
