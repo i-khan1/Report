@@ -301,14 +301,14 @@
         "SortTime":  300.3
     },
     {
-        "Subject":  "Daily Option Exercise Assignments File to Valuable",
+        "Subject":  "Daily SOD VCTY CASH File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.31666666666666
     },
     {
-        "Subject":  "Daily SOD VCTY CASH File",
+        "Subject":  "Daily Option Exercise Assignments File to Valuable",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -329,14 +329,14 @@
         "SortTime":  300.41666666666669
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "Finance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.43333333333334
     },
     {
-        "Subject":  "Finance Reports",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/23/2026 5:00 AM",
         "Status":  "Present",
@@ -768,6 +768,20 @@
         "ReceivedTime":  "12/23/2026 8:06 AM",
         "Status":  "Present",
         "SortTime":  486.16666666666669
+    },
+    {
+        "Subject":  "Fixed Income Inteliclear Trial Balance",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/23/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.25
+    },
+    {
+        "Subject":  "Daily c Report",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/23/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.26666666666665
     },
     {
         "Subject":  "FAILURE File Not Available on SFTP",
