@@ -756,6 +756,13 @@
         "SortTime":  481.13333333333333
     },
     {
+        "Subject":  "Daily SOD to BitDelta Limited",
+        "ExpectedTime":  "8:05 AM",
+        "ReceivedTime":  "12/23/2026 8:05 AM",
+        "Status":  "Present",
+        "SortTime":  485.18333333333334
+    },
+    {
         "Subject":  "DO File Check",
         "ExpectedTime":  "7:06 AM",
         "ReceivedTime":  "12/23/2026 8:06 AM",
@@ -772,13 +779,6 @@
     {
         "Subject":  "FAILED Fixed Income Risk Master Summary Report",
         "ExpectedTime":  "7:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "Daily SOD to BitDelta Limited",
-        "ExpectedTime":  "8:05 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
