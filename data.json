@@ -154,6 +154,20 @@
         "SortTime":  195.18333333333334
     },
     {
+        "Subject":  "Daily SOD ETB File to Galloway Capital LP",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/24/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.23333333333335
+    },
+    {
+        "Subject":  "Daily SOD ETB File to QUICK CAPITAL LLC",
+        "ExpectedTime":  "3:30 AM",
+        "ReceivedTime":  "12/24/2026 3:30 AM",
+        "Status":  "Present",
+        "SortTime":  210.28333333333333
+    },
+    {
         "Subject":  "Failed Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "",
