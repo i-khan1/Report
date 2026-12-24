@@ -315,14 +315,14 @@
         "SortTime":  300.41666666666669
     },
     {
-        "Subject":  "Daily SOD VCPS Files For Navcon",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/24/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.43333333333334
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "Daily SOD VCPS Files For Navcon",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/24/2026 5:00 AM",
         "Status":  "Present",
@@ -761,6 +761,13 @@
         "ReceivedTime":  "12/24/2026 8:30 AM",
         "Status":  "Present",
         "SortTime":  510.2166666666667
+    },
+    {
+        "Subject":  "AVSC Journal File",
+        "ExpectedTime":  "8:45 AM",
+        "ReceivedTime":  "12/24/2026 8:45 AM",
+        "Status":  "Present",
+        "SortTime":  525.7
     },
     {
         "Subject":  "VCVW OvernightSilexxPosition File Status SUCCESS",
