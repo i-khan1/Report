@@ -574,6 +574,13 @@
         "SortTime":  363.56666666666666
     },
     {
+        "Subject":  "Daily Cust Short Int file for Vaticine",
+        "ExpectedTime":  "5:45 AM",
+        "ReceivedTime":  "12/24/2026 6:11 AM",
+        "Status":  "Present",
+        "SortTime":  371.78333333333336
+    },
+    {
         "Subject":  "VCVW OvernightSilexxPosition File Status SUCCESS",
         "ExpectedTime":  "4:28 AM",
         "ReceivedTime":  "",
@@ -597,13 +604,6 @@
     {
         "Subject":  "FAILED Egret File Upload",
         "ExpectedTime":  "3:40 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "Daily Cust Short Int file for Vaticine",
-        "ExpectedTime":  "5:45 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
