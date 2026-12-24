@@ -805,6 +805,13 @@
         "SortTime":  556.15
     },
     {
+        "Subject":  "Daily AVSC Lifecycle File of Succession",
+        "ExpectedTime":  "9:30 AM",
+        "ReceivedTime":  "12/24/2026 9:30 AM",
+        "Status":  "Present",
+        "SortTime":  570.30000000000007
+    },
+    {
         "Subject":  "VCVW OvernightSilexxPosition File Status SUCCESS",
         "ExpectedTime":  "4:28 AM",
         "ReceivedTime":  "",
