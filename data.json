@@ -301,14 +301,14 @@
         "SortTime":  300.31666666666666
     },
     {
-        "Subject":  "Daily Expired Options Assignments Velocity File",
+        "Subject":  "BONY Posision File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/24/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.41666666666669
     },
     {
-        "Subject":  "BONY Posision File",
+        "Subject":  "Daily Expired Options Assignments Velocity File",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/24/2026 5:00 AM",
         "Status":  "Present",
@@ -908,6 +908,13 @@
         "ReceivedTime":  "12/24/2026 2:56 PM",
         "Status":  "Present",
         "SortTime":  896.16666666666663
+    },
+    {
+        "Subject":  "DVP Open Items Report at Velocity Clearing",
+        "ExpectedTime":  "3:00 PM",
+        "ReceivedTime":  "12/24/2026 3:00 PM",
+        "Status":  "Present",
+        "SortTime":  900.76666666666665
     },
     {
         "Subject":  "DVP Open Items Report for",
