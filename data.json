@@ -190,10 +190,10 @@
     },
     {
         "Subject":  "Daily OTC File",
-        "ExpectedTime":  "3:51 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ExpectedTime":  "3:50 AM",
+        "ReceivedTime":  "12/24/2026 3:54 AM",
+        "Status":  "Present",
+        "SortTime":  234.85
     },
     {
         "Subject":  "FAILED Egret File Upload",
@@ -212,13 +212,6 @@
     {
         "Subject":  "Daily SOD Files for Bull Markets",
         "ExpectedTime":  "3:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "Daily OTC File",
-        "ExpectedTime":  "3:50 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
