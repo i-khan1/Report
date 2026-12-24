@@ -147,8 +147,22 @@
         "SortTime":  185.26666666666668
     },
     {
+        "Subject":  "SUCCESS File Download",
+        "ExpectedTime":  "5:44 AM",
+        "ReceivedTime":  "12/24/2026 3:15 AM",
+        "Status":  "Present",
+        "SortTime":  195.18333333333334
+    },
+    {
         "Subject":  "Failed Master Account Profile File",
         "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
+        "Subject":  "FAILURE File Not Available on SFTP",
+        "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
