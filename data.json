@@ -770,6 +770,20 @@
         "SortTime":  525.7
     },
     {
+        "Subject":  "Daily RMS Audit History File",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/24/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.2166666666667
+    },
+    {
+        "Subject":  "Daily NTA File For Vaticine",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/24/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.75
+    },
+    {
         "Subject":  "VCVW OvernightSilexxPosition File Status SUCCESS",
         "ExpectedTime":  "4:28 AM",
         "ReceivedTime":  "",
