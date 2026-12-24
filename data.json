@@ -315,14 +315,14 @@
         "SortTime":  300.41666666666669
     },
     {
-        "Subject":  "Compliance Reports",
+        "Subject":  "Daily SOD VCPS Files For Navcon",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/24/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.43333333333334
     },
     {
-        "Subject":  "Daily SOD VCPS Files For Navcon",
+        "Subject":  "Compliance Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/24/2026 5:00 AM",
         "Status":  "Present",
@@ -747,6 +747,20 @@
         "ReceivedTime":  "12/24/2026 8:06 AM",
         "Status":  "Present",
         "SortTime":  486.13333333333333
+    },
+    {
+        "Subject":  "Daily c Report",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/24/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.2166666666667
+    },
+    {
+        "Subject":  "Fixed Income Inteliclear Trial Balance",
+        "ExpectedTime":  "8:30 AM",
+        "ReceivedTime":  "12/24/2026 8:30 AM",
+        "Status":  "Present",
+        "SortTime":  510.2166666666667
     },
     {
         "Subject":  "VCVW OvernightSilexxPosition File Status SUCCESS",
