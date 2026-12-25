@@ -252,14 +252,14 @@
         "SortTime":  300.31666666666666
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Options Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/25/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.33333333333331
     },
     {
-        "Subject":  "Options Reports",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/25/2026 5:00 AM",
         "Status":  "Present",
@@ -392,14 +392,14 @@
         "SortTime":  363.7166666666667
     },
     {
-        "Subject":  "Velocity Fixed Income Repo Daily P L",
+        "Subject":  "Velocity Fixed Income Net Cap Repo",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/25/2026 6:15 AM",
         "Status":  "Present",
         "SortTime":  375.2
     },
     {
-        "Subject":  "Velocity Fixed Income Net Cap Repo",
+        "Subject":  "Velocity Fixed Income Repo Daily P L",
         "ExpectedTime":  "6:15 AM",
         "ReceivedTime":  "12/25/2026 6:15 AM",
         "Status":  "Present",
@@ -474,6 +474,13 @@
         "ReceivedTime":  "12/25/2026 7:15 AM",
         "Status":  "Present",
         "SortTime":  435.40000000000003
+    },
+    {
+        "Subject":  "OPNSACOB",
+        "ExpectedTime":  "7:30 AM",
+        "ReceivedTime":  "12/25/2026 7:30 AM",
+        "Status":  "Present",
+        "SortTime":  450.23333333333335
     },
     {
         "Subject":  "Stock VS Borrow File",
