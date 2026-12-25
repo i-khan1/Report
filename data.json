@@ -149,9 +149,9 @@
     {
         "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ReceivedTime":  "12/25/2026 3:40 AM",
+        "Status":  "Present",
+        "SortTime":  220.20000000000002
     },
     {
         "Subject":  "Daily SOD ETB File to STRATOSPHERE CAPITAL LLC",
@@ -168,6 +168,13 @@
         "SortTime":  999999
     },
     {
+        "Subject":  "FAILURE File Not Available on SFTP",
+        "ExpectedTime":  "3:15 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
         "Subject":  "Daily Position File",
         "ExpectedTime":  "2:19 AM",
         "ReceivedTime":  "",
@@ -177,13 +184,6 @@
     {
         "Subject":  "Daily VCPS Position to Ambrus",
         "ExpectedTime":  "3:01 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "FAILURE File Not Available on SFTP",
-        "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
