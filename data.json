@@ -595,6 +595,27 @@
         "SortTime":  666.18333333333339
     },
     {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/25/2026 12:03 PM",
+        "Status":  "Present",
+        "SortTime":  723.16666666666663
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/25/2026 12:03 PM",
+        "Status":  "Present",
+        "SortTime":  723.6
+    },
+    {
+        "Subject":  "DO File Check",
+        "ExpectedTime":  "7:06 AM",
+        "ReceivedTime":  "12/25/2026 12:06 PM",
+        "Status":  "Present",
+        "SortTime":  726.15
+    },
+    {
         "Subject":  "Daily UNAFFIRM Report for",
         "ExpectedTime":  "12:00 PM",
         "ReceivedTime":  "",
