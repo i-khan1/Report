@@ -7,6 +7,20 @@
         "SortTime":  71.666666666666671
     },
     {
+        "Subject":  "HIGH BetaNXT CBRS upload failed",
+        "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "12/26/2026 3:00 AM",
+        "Status":  "Present",
+        "SortTime":  180.20000000000002
+    },
+    {
+        "Subject":  "SUCCESS Egret File Upload",
+        "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
         "Subject":  "Success AWS Backup Server Database Date",
         "ExpectedTime":  "2:43 AM",
         "ReceivedTime":  "",
