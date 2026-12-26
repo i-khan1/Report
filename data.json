@@ -63,6 +63,20 @@
         "SortTime":  317.28333333333336
     },
     {
+        "Subject":  "Daily LATAM Margin Report",
+        "ExpectedTime":  "10:29 AM",
+        "ReceivedTime":  "12/26/2026 6:59 AM",
+        "Status":  "Present",
+        "SortTime":  419.53333333333336
+    },
+    {
+        "Subject":  "TradeBlazer Reports",
+        "ExpectedTime":  "8:00 AM",
+        "ReceivedTime":  "12/26/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.2166666666667
+    },
+    {
         "Subject":  "FAILURE File Not Available on SFTP",
         "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
