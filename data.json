@@ -1,7 +1,16 @@
-﻿{
-    "Subject":  "NVSTR files generated",
-    "ExpectedTime":  "1:30 AM",
-    "ReceivedTime":  "12/28/2026 1:30 AM",
-    "Status":  "Present",
-    "SortTime":  90.166666666666671
-}
+﻿[
+    {
+        "Subject":  "NVSTR files generated",
+        "ExpectedTime":  "1:30 AM",
+        "ReceivedTime":  "12/28/2026 1:30 AM",
+        "Status":  "Present",
+        "SortTime":  90.166666666666671
+    },
+    {
+        "Subject":  "Daily Position File",
+        "ExpectedTime":  "2:19 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    }
+]
