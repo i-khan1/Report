@@ -63,13 +63,6 @@
         "SortTime":  160.48333333333335
     },
     {
-        "Subject":  "Success Master Account Profile File",
-        "ExpectedTime":  "3:00 AM",
-        "ReceivedTime":  "12/30/2026 3:00 AM",
-        "Status":  "Present",
-        "SortTime":  180.26666666666668
-    },
-    {
         "Subject":  "SUCCESS Egret File Upload",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/30/2026 3:00 AM",
@@ -77,14 +70,21 @@
         "SortTime":  180.26666666666668
     },
     {
-        "Subject":  "Daily ETB to GTN Middle East",
+        "Subject":  "Success Master Account Profile File",
+        "ExpectedTime":  "3:00 AM",
+        "ReceivedTime":  "12/30/2026 3:00 AM",
+        "Status":  "Present",
+        "SortTime":  180.26666666666668
+    },
+    {
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/30/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.31666666666666
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "Daily ETB to GTN Middle East",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/30/2026 3:00 AM",
         "Status":  "Present",
@@ -644,6 +644,41 @@
         "SortTime":  395.35
     },
     {
+        "Subject":  "Daily LATAM Margin Report",
+        "ExpectedTime":  "10:29 AM",
+        "ReceivedTime":  "12/30/2026 6:59 AM",
+        "Status":  "Present",
+        "SortTime":  419.5
+    },
+    {
+        "Subject":  "Daily SOD to Acumen Global",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/30/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.26666666666665
+    },
+    {
+        "Subject":  "TradeBlazer Reports",
+        "ExpectedTime":  "8:00 AM",
+        "ReceivedTime":  "12/30/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.36666666666667
+    },
+    {
+        "Subject":  "Stock VS Borrow File",
+        "ExpectedTime":  "7:00 AM",
+        "ReceivedTime":  "12/30/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.36666666666667
+    },
+    {
+        "Subject":  "SUCCESS Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "9:37 PM",
+        "ReceivedTime":  "12/30/2026 7:00 AM",
+        "Status":  "Present",
+        "SortTime":  420.7166666666667
+    },
+    {
         "Subject":  "FAILURE File Not Available on SFTP",
         "ExpectedTime":  "3:15 AM",
         "ReceivedTime":  "",
@@ -658,8 +693,8 @@
         "SortTime":  999999
     },
     {
-        "Subject":  "Succession daily Audit Trail Report",
-        "ExpectedTime":  "5:30 AM",
+        "Subject":  "FAILED Fixed Income Risk Master Summary Report",
+        "ExpectedTime":  "7:00 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
@@ -674,6 +709,13 @@
     {
         "Subject":  "Daily Open SD Fails Report for Capital",
         "ExpectedTime":  "5:00 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
+        "Subject":  "Succession daily Audit Trail Report",
+        "ExpectedTime":  "5:30 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
