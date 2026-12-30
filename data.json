@@ -357,14 +357,14 @@
         "SortTime":  300.88333333333333
     },
     {
-        "Subject":  "New Account Reports",
+        "Subject":  "Risk Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.90000000000003
     },
     {
-        "Subject":  "Risk Reports",
+        "Subject":  "New Account Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
@@ -859,6 +859,13 @@
         "ReceivedTime":  "12/30/2026 11:06 AM",
         "Status":  "Present",
         "SortTime":  666.2
+    },
+    {
+        "Subject":  "Daily SOD to Usmart Capital LLC",
+        "ExpectedTime":  "11:50 AM",
+        "ReceivedTime":  "12/30/2026 11:50 AM",
+        "Status":  "Present",
+        "SortTime":  710.65
     },
     {
         "Subject":  "ACATS GENERATED Batch",
