@@ -77,14 +77,14 @@
         "SortTime":  180.26666666666668
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "Daily ETB to GTN Middle East",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/30/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.31666666666666
     },
     {
-        "Subject":  "Daily ETB to GTN Middle East",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/30/2026 3:00 AM",
         "Status":  "Present",
@@ -357,14 +357,14 @@
         "SortTime":  300.88333333333333
     },
     {
-        "Subject":  "Risk Reports",
+        "Subject":  "New Account Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.90000000000003
     },
     {
-        "Subject":  "New Account Reports",
+        "Subject":  "Risk Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
@@ -630,11 +630,18 @@
         "SortTime":  390.41666666666669
     },
     {
+        "Subject":  "Marks What we owe",
+        "ExpectedTime":  "6:32 AM",
+        "ReceivedTime":  "12/30/2026 6:32 AM",
+        "Status":  "Present",
+        "SortTime":  392.61666666666667
+    },
+    {
         "Subject":  "Daily Cash Account and Reg SHO Report",
         "ExpectedTime":  "5:30 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "ReceivedTime":  "12/30/2026 6:35 AM",
+        "Status":  "Present",
+        "SortTime":  395.35
     },
     {
         "Subject":  "FAILURE File Not Available on SFTP",
@@ -651,6 +658,13 @@
         "SortTime":  999999
     },
     {
+        "Subject":  "Succession daily Audit Trail Report",
+        "ExpectedTime":  "5:30 AM",
+        "ReceivedTime":  "",
+        "Status":  "Missing",
+        "SortTime":  999999
+    },
+    {
         "Subject":  "Daily PTP Block List",
         "ExpectedTime":  "4:05 AM",
         "ReceivedTime":  "",
@@ -660,13 +674,6 @@
     {
         "Subject":  "Daily Open SD Fails Report for Capital",
         "ExpectedTime":  "5:00 AM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
-    },
-    {
-        "Subject":  "Succession daily Audit Trail Report",
-        "ExpectedTime":  "5:30 AM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
