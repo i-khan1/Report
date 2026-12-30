@@ -77,14 +77,14 @@
         "SortTime":  180.26666666666668
     },
     {
-        "Subject":  "Daily ETB to GTN Middle East",
+        "Subject":  "Daily SOD to ITG Bahamas Inc",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/30/2026 3:00 AM",
         "Status":  "Present",
         "SortTime":  180.31666666666666
     },
     {
-        "Subject":  "Daily SOD to ITG Bahamas Inc",
+        "Subject":  "Daily ETB to GTN Middle East",
         "ExpectedTime":  "3:00 AM",
         "ReceivedTime":  "12/30/2026 3:00 AM",
         "Status":  "Present",
@@ -357,14 +357,14 @@
         "SortTime":  300.88333333333333
     },
     {
-        "Subject":  "Risk Reports",
+        "Subject":  "New Account Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.90000000000003
     },
     {
-        "Subject":  "New Account Reports",
+        "Subject":  "Risk Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
@@ -579,6 +579,20 @@
         "ReceivedTime":  "12/30/2026 6:01 AM",
         "Status":  "Present",
         "SortTime":  361.01666666666665
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/30/2026 6:04 AM",
+        "Status":  "Present",
+        "SortTime":  364.41666666666669
+    },
+    {
+        "Subject":  "Daily VCLT Reports",
+        "ExpectedTime":  "6:09 AM",
+        "ReceivedTime":  "12/30/2026 6:04 AM",
+        "Status":  "Present",
+        "SortTime":  364.68333333333334
     },
     {
         "Subject":  "Daily Cash Account and Reg SHO Report",
