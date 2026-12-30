@@ -357,14 +357,14 @@
         "SortTime":  300.88333333333333
     },
     {
-        "Subject":  "New Account Reports",
+        "Subject":  "Risk Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
         "SortTime":  300.90000000000003
     },
     {
-        "Subject":  "Risk Reports",
+        "Subject":  "New Account Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/30/2026 5:00 AM",
         "Status":  "Present",
@@ -803,6 +803,20 @@
         "ReceivedTime":  "12/30/2026 8:45 AM",
         "Status":  "Present",
         "SortTime":  525.7166666666667
+    },
+    {
+        "Subject":  "Daily RMS Audit History File",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/30/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.26666666666665
+    },
+    {
+        "Subject":  "Daily NTA File For Vaticine",
+        "ExpectedTime":  "9:00 AM",
+        "ReceivedTime":  "12/30/2026 9:00 AM",
+        "Status":  "Present",
+        "SortTime":  540.8
     },
     {
         "Subject":  "FAILURE File Not Available on SFTP",
