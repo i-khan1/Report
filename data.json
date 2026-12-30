@@ -1008,11 +1008,11 @@
         "SortTime":  1050.2666666666667
     },
     {
-        "Subject":  "DVP Open Items Report for",
-        "ExpectedTime":  "12:00 PM",
-        "ReceivedTime":  "",
-        "Status":  "Missing",
-        "SortTime":  999999
+        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
+        "ExpectedTime":  "5:02 PM",
+        "ReceivedTime":  "12/30/2026 6:01 PM",
+        "Status":  "Present",
+        "SortTime":  1081.8666666666668
     },
     {
         "Subject":  "ACATS SUCCESS Batch",
@@ -1029,15 +1029,15 @@
         "SortTime":  999999
     },
     {
-        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
-        "ExpectedTime":  "2:16 PM",
+        "Subject":  "Daily CBRS Confirmation to Taxes",
+        "ExpectedTime":  "4:12 PM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
     },
     {
-        "Subject":  "Daily PROD to UAT New Account Opening Report Accounts",
-        "ExpectedTime":  "5:02 PM",
+        "Subject":  "VEL SEC DB Transaction Availability ALL MONTHS MATCHED Through",
+        "ExpectedTime":  "2:16 PM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
@@ -1050,8 +1050,8 @@
         "SortTime":  999999
     },
     {
-        "Subject":  "Daily CBRS Confirmation to Taxes",
-        "ExpectedTime":  "4:12 PM",
+        "Subject":  "DVP Open Items Report for",
+        "ExpectedTime":  "12:00 PM",
         "ReceivedTime":  "",
         "Status":  "Missing",
         "SortTime":  999999
