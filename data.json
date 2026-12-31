@@ -371,14 +371,14 @@
         "SortTime":  300.98333333333335
     },
     {
-        "Subject":  "Daily Options Reports for Capital",
+        "Subject":  "OIR and REGSHO Reports",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/31/2026 5:01 AM",
         "Status":  "Present",
         "SortTime":  301
     },
     {
-        "Subject":  "OIR and REGSHO Reports",
+        "Subject":  "Daily Options Reports for Capital",
         "ExpectedTime":  "5:00 AM",
         "ReceivedTime":  "12/31/2026 5:01 AM",
         "Status":  "Present",
@@ -705,6 +705,13 @@
         "ReceivedTime":  "12/31/2026 7:15 AM",
         "Status":  "Present",
         "SortTime":  435.45
+    },
+    {
+        "Subject":  "Exercise and Assignment file for VCLT",
+        "ExpectedTime":  "7:21 AM",
+        "ReceivedTime":  "12/31/2026 7:21 AM",
+        "Status":  "Present",
+        "SortTime":  441.75
     },
     {
         "Subject":  "FAILED Egret File Upload",
